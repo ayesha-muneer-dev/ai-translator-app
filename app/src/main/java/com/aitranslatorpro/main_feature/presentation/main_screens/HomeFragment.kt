@@ -15,6 +15,9 @@ import androidx.core.os.bundleOf
 import com.aitranslatorpro.utilis.openChooseLanguage
 import com.aitranslatorpro.utilis.navigateTo
 import com.aitranslatorpro.R
+import com.aitranslatorpro.core.config.RemoteConfigManager
+import org.koin.android.ext.android.inject
+import androidx.core.view.isVisible
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
@@ -30,6 +33,7 @@ import com.aitranslatorpro.databinding.FragmentHomeBinding
 class HomeFragment : Fragment() {
 
     private val pairViewModel: LanguagePairViewModel by viewModel()
+    private val remoteConfig: RemoteConfigManager by inject()
 
     private val voice = VoiceInput(this, { pairViewModel.languages.value.first.locale }) { text ->
         openTranslator(text, SavedKind.VOICE)
@@ -87,6 +91,16 @@ class HomeFragment : Fragment() {
         }
         viewLifecycleOwner.lifecycleScope.launch {
             viewLifecycleOwner.repeatOnLifecycle(Lifecycle.State.STARTED) {
+                launch {
+                    remoteConfig.flags.collect { flags ->
+                        binding.cardAiChat.isVisible = flags.aiChat
+                        binding.cardTalkingTranslator.isVisible = flags.talkingTranslator
+                        binding.cardCamera.isVisible = flags.cameraTranslator
+                        binding.cardDictionary.isVisible = flags.dictionary
+                        binding.cardDocumentTranslator.isVisible = flags.documentTranslator
+                        binding.cardPhrases.isVisible = flags.phrasebook
+                    }
+                }
                 pairViewModel.languages.collect { (source, target) ->
                     binding.tvSourceLanguage.text = source.localizedName
                     binding.ivSourceFlag.setFlag(source)

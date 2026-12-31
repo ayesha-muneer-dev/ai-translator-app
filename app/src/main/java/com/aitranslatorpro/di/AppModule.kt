@@ -38,6 +38,9 @@ import org.koin.core.module.dsl.viewModel
 import org.koin.dsl.module
 
 val appModule = module {
+    // Remote Config feature flags
+    single { com.aitranslatorpro.core.config.RemoteConfigManager() }
+
     // Database
     single {
         Room.databaseBuilder(androidContext(), AppDatabase::class.java, "ai_translator.db").build()
