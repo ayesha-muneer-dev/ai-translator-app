@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "677152675828",
+    "project_id": "aitranslatorpro-4fe1e",
+    "storage_bucket": "aitranslatorpro-4fe1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:677152675828:android:00a2dbc919a0eb4c354ba1",
+        "android_client_info": {
+          "package_name": "com.aitranslatorpro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4J8mkAiUtbJ_LDM4MUjbO6IU_PyHPGM8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
