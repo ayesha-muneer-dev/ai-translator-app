@@ -6,6 +6,7 @@ import org.koin.android.ext.koin.androidContext
 import org.koin.android.ext.koin.androidLogger
 import com.aitranslatorpro.core.config.RemoteConfigManager
 import org.koin.android.ext.android.getKoin
+import com.aitranslatorpro.core.notification.AppMessagingService
 import org.koin.core.context.startKoin
 
 class BaseApp : Application() {
@@ -20,5 +21,6 @@ class BaseApp : Application() {
         // Load feature flags from Firebase Remote Config (defaults/cached values apply until it finishes).
         val isDebug = (applicationInfo.flags and android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0
         getKoin().get<RemoteConfigManager>().start(debug = isDebug)
+        AppMessagingService.createChannel(this)
     }
 }

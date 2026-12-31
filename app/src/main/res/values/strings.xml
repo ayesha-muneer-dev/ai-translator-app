@@ -386,4 +386,5 @@
     <string name="rate_dialog_title">Thanks!</string>
     <string name="rate_dialog_message">We will work harder to make you more satisfied.</string>
     <string name="toast_rate_thanks">Thanks for your feedback</string>
+    <string name="notification_channel_name">General notifications</string>
 </resources>
