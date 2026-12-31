@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M4,7H20M10,11V17M14,11V17M5,7L6,19C6,19.55 6.45,20 7,20H17C17.55,20 18,19.55 18,19L19,7M9,7V4.5C9,4.22 9.22,4 9.5,4H14.5C14.78,4 15,4.22 15,4.5V7"
+        android:strokeWidth="1.8"
+        android:strokeColor="@color/delete_dialog_confirm_background"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

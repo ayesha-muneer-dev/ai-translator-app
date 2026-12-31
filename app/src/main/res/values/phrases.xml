@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="phrases_greeting">
+        <item>Hello</item>
+        <item>My name is…</item>
+        <item>Excuse me</item>
+        <item>Good morning</item>
+        <item>Good night</item>
+        <item>Nice to meet you</item>
+    </string-array>
+    <string-array name="phrases_language">
+        <item>Do you speak English?</item>
+        <item>I don\'t understand</item>
+        <item>Could you speak slowly, please?</item>
+        <item>Can you repeat that?</item>
+        <item>How do you say this word?</item>
+        <item>I am learning your language</item>
+    </string-array>
+    <string-array name="phrases_money">
+        <item>How much is this?</item>
+        <item>Can I pay by card?</item>
+        <item>Where is the nearest ATM?</item>
+        <item>Do you have change?</item>
+        <item>It is too expensive</item>
+        <item>Can I have a receipt?</item>
+    </string-array>
+    <string-array name="phrases_general">
+        <item>Where is the bathroom?</item>
+        <item>I need help</item>
+        <item>Where is the train station?</item>
+        <item>Can you help me, please?</item>
+        <item>I am lost</item>
+        <item>Call a doctor, please</item>
+    </string-array>
+    <string-array name="phrases_basics">
+        <item>Yes</item>
+        <item>No</item>
+        <item>Please</item>
+        <item>Thank you</item>
+        <item>You are welcome</item>
+        <item>I am sorry</item>
+    </string-array>
+    <string name="phrase_count_format">%d phrases</string>
+    <string name="phrase_translating">Translating…</string>
+    <string name="phrase_failed">Could not translate. Check your internet.</string>
+    <string name="phrase_saved">Phrase saved</string>
+    <string name="phrase_already_saved">Already saved</string>
+    <string name="phrase_none_found">No phrases found.</string>
+</resources>

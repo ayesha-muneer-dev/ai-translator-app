@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".main_feature.presentation.section_screens.CameraFragment">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/camera_padding_horizontal"
+    android:paddingTop="@dimen/screen_padding_top"
+    android:paddingEnd="@dimen/camera_padding_horizontal"
+    android:paddingBottom="@dimen/camera_padding_bottom">
+
+        <!-- Language selector -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/btnSourceLanguage"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_language_pill"
+                android:clickable="true"
+                android:contentDescription="@string/cd_select_source_language"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/language_pill_padding_horizontal"
+                android:paddingVertical="@dimen/language_pill_padding_vertical">
+
+                <FrameLayout
+                    android:layout_width="@dimen/flag_tile_width"
+                    android:layout_height="@dimen/flag_tile_height"
+                    android:background="@drawable/bg_flag_tile"
+                    android:elevation="@dimen/flag_tile_elevation"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/flag_tile_shadow">
+
+                    <ImageView
+                        android:id="@+id/ivSourceFlag"
+                        android:layout_width="@dimen/flag_image_size"
+                        android:layout_height="@dimen/flag_image_size"
+                        android:layout_gravity="center"
+                        android:contentDescription="@string/cd_flag"
+                        android:src="@drawable/img_english_flag" />
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/language_pill_gap"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/language_from"
+                        android:textAppearance="@style/TextAppearance.App.Caption" />
+
+                    <TextView
+                        android:id="@+id/tvSourceLanguage"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/language_english"
+                        android:textAppearance="@style/TextAppearance.App.LanguageName" />
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="@dimen/chevron_size"
+                    android:layout_height="@dimen/chevron_size"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_forword" />
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/btnSwapLanguages"
+                android:layout_width="@dimen/swap_button_width"
+                android:layout_height="@dimen/swap_button_height"
+                android:layout_marginHorizontal="@dimen/language_row_gap"
+                android:background="@drawable/bg_swap_button"
+                android:contentDescription="@string/cd_swap_languages"
+                android:elevation="@dimen/swap_button_elevation"
+                android:outlineAmbientShadowColor="@color/transparent"
+                android:outlineSpotShadowColor="@color/swap_button_shadow"
+                android:padding="@dimen/swap_button_padding"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_swap_language" />
+
+            <LinearLayout
+                android:id="@+id/btnTargetLanguage"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@drawable/bg_language_pill"
+                android:clickable="true"
+                android:contentDescription="@string/cd_select_target_language"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/language_pill_padding_horizontal"
+                android:paddingVertical="@dimen/language_pill_padding_vertical">
+
+                <FrameLayout
+                    android:layout_width="@dimen/flag_tile_width"
+                    android:layout_height="@dimen/flag_tile_height"
+                    android:background="@drawable/bg_flag_tile"
+                    android:elevation="@dimen/flag_tile_elevation"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/flag_tile_shadow">
+
+                    <ImageView
+                        android:id="@+id/ivTargetFlag"
+                        android:layout_width="@dimen/flag_image_size"
+                        android:layout_height="@dimen/flag_image_size"
+                        android:layout_gravity="center"
+                        android:contentDescription="@string/cd_flag"
+                        android:src="@drawable/img_spanish_flag" />
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/language_pill_gap"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/language_to"
+                        android:textAppearance="@style/TextAppearance.App.Caption" />
+
+                    <TextView
+                        android:id="@+id/tvTargetLanguage"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/language_spanish"
+                        android:textAppearance="@style/TextAppearance.App.LanguageName" />
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="@dimen/chevron_size"
+                    android:layout_height="@dimen/chevron_size"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_forword" />
+            </LinearLayout>
+        </LinearLayout>
+
+    <!-- Camera card -->
+    <FrameLayout
+        android:id="@+id/cameraCard"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/camera_card_margin_top"
+        android:layout_weight="1"
+        android:background="@drawable/bg_camera_card"
+        android:clipToOutline="true"
+        android:elevation="@dimen/camera_card_elevation"
+        android:outlineAmbientShadowColor="@color/transparent"
+        android:outlineSpotShadowColor="@color/camera_card_shadow">
+
+        <androidx.camera.view.PreviewView
+            android:id="@+id/previewView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:scaleType="fillCenter" />
+
+        <!-- Scan frame -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="@dimen/camera_frame_margin_horizontal"
+            android:layout_marginTop="@dimen/camera_frame_margin_top"
+            android:layout_marginEnd="@dimen/camera_frame_margin_horizontal"
+            android:layout_marginBottom="@dimen/camera_frame_margin_bottom"
+            android:contentDescription="@string/cd_scan_frame">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_camera_frame_outline" />
+
+                <ImageView
+                    android:layout_width="@dimen/camera_corner_size"
+                    android:layout_height="@dimen/camera_corner_size"
+                    android:layout_gravity="top|start"
+                    android:importantForAccessibility="no"
+                    android:rotation="0"
+                    android:src="@drawable/ic_scan_corner" />
+                <ImageView
+                    android:layout_width="@dimen/camera_corner_size"
+                    android:layout_height="@dimen/camera_corner_size"
+                    android:layout_gravity="top|end"
+                    android:importantForAccessibility="no"
+                    android:rotation="90"
+                    android:src="@drawable/ic_scan_corner" />
+                <ImageView
+                    android:layout_width="@dimen/camera_corner_size"
+                    android:layout_height="@dimen/camera_corner_size"
+                    android:layout_gravity="bottom|end"
+                    android:importantForAccessibility="no"
+                    android:rotation="180"
+                    android:src="@drawable/ic_scan_corner" />
+                <ImageView
+                    android:layout_width="@dimen/camera_corner_size"
+                    android:layout_height="@dimen/camera_corner_size"
+                    android:layout_gravity="bottom|start"
+                    android:importantForAccessibility="no"
+                    android:rotation="270"
+                    android:src="@drawable/ic_scan_corner" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/camera_scan_line_height"
+                android:layout_gravity="center_vertical"
+                android:layout_marginHorizontal="@dimen/camera_scan_line_margin_horizontal"
+                android:background="@drawable/bg_camera_scan_line" />
+
+            <TextView
+                android:id="@+id/tvHint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|center_horizontal"
+                android:layout_marginBottom="@dimen/camera_hint_margin_bottom"
+                android:text="@string/camera_hint"
+                android:textAppearance="@style/TextAppearance.App.CameraHint" />
+        </FrameLayout>
+
+        <!-- Controls -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/camera_controls_height"
+            android:layout_gravity="bottom">
+
+            <ImageButton
+                android:id="@+id/btnGallery"
+                android:layout_width="@dimen/camera_gallery_size"
+                android:layout_height="@dimen/camera_gallery_size"
+                android:layout_gravity="center_vertical|start"
+                android:layout_marginStart="@dimen/camera_gallery_margin_start"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/cd_pick_from_gallery"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_gallery"
+                android:tint="@color/white" />
+
+            <ImageButton
+                android:id="@+id/btnShutter"
+                android:layout_width="@dimen/camera_shutter_size"
+                android:layout_height="@dimen/camera_shutter_size"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_camera_shutter"
+                android:contentDescription="@string/cd_take_photo" />
+        </FrameLayout>
+    </FrameLayout>
+</LinearLayout>
+</FrameLayout>

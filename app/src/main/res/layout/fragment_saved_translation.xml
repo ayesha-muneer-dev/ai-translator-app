@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".main_feature.presentation.section_screens.SavedTranslationFragment">
+
+    <!-- Top bar: stays at the top while the list scrolls -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/phrasebook_padding_horizontal"
+        android:paddingTop="@dimen/screen_padding_top"
+        android:paddingEnd="@dimen/phrasebook_padding_horizontal">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/settings_content_margin_horizontal"
+            android:text="@string/saved_translation_title"
+            android:textAppearance="@style/TextAppearance.App.Title" />
+
+    <!-- Filter tabs -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/settings_content_margin_horizontal"
+        android:layout_marginTop="@dimen/saved_tabs_margin_top"
+        android:overScrollMode="never"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:divider="@drawable/divider_saved_tab"
+            android:orientation="horizontal"
+            android:showDividers="middle">
+
+        <TextView
+            android:id="@+id/tabAll"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_saved_tab_active"
+            android:clickable="true"
+            android:focusable="true"
+            android:paddingHorizontal="@dimen/saved_tab_padding_horizontal"
+            android:paddingVertical="@dimen/saved_tab_padding_vertical"
+            android:text="@string/saved_tab_all"
+            android:textAppearance="@style/TextAppearance.App.SavedTab.Active" />
+
+        <TextView
+            android:id="@+id/tabText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_saved_tab"
+            android:clickable="true"
+            android:focusable="true"
+            android:paddingHorizontal="@dimen/saved_tab_padding_horizontal"
+            android:paddingVertical="@dimen/saved_tab_padding_vertical"
+            android:text="@string/saved_tab_text"
+            android:textAppearance="@style/TextAppearance.App.SavedTab" />
+
+        <TextView
+            android:id="@+id/tabVoice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_saved_tab"
+            android:clickable="true"
+            android:focusable="true"
+            android:paddingHorizontal="@dimen/saved_tab_padding_horizontal"
+            android:paddingVertical="@dimen/saved_tab_padding_vertical"
+            android:text="@string/saved_tab_voice"
+            android:textAppearance="@style/TextAppearance.App.SavedTab" />
+
+        <TextView
+            android:id="@+id/tabCamera"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_saved_tab"
+            android:clickable="true"
+            android:focusable="true"
+            android:paddingHorizontal="@dimen/saved_tab_padding_horizontal"
+            android:paddingVertical="@dimen/saved_tab_padding_vertical"
+            android:text="@string/saved_tab_camera"
+            android:textAppearance="@style/TextAppearance.App.SavedTab" />
+        </LinearLayout>
+    </HorizontalScrollView>
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/saved_content_padding_horizontal"
+            android:paddingEnd="@dimen/saved_content_padding_horizontal"
+            android:paddingBottom="@dimen/screen_padding_bottom">
+
+            <!-- Saved cards -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvSaved"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/saved_section_gap"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:nestedScrollingEnabled="false"
+                android:overScrollMode="never"
+                tools:itemCount="3"
+                tools:listitem="@layout/item_saved_translation" />
+
+            <TextView
+                android:id="@+id/tvEmpty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/empty_state_margin_top"
+                android:gravity="center"
+                android:text="@string/saved_empty"
+                android:textAppearance="@style/TextAppearance.App.Counter"
+                android:visibility="gone" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

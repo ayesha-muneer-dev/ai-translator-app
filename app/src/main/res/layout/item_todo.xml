@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/todo_content_margin_horizontal"
+    android:layout_marginTop="@dimen/todo_card_gap"
+    android:background="@drawable/bg_todo_card"
+    android:elevation="@dimen/todo_card_elevation"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:outlineAmbientShadowColor="@color/transparent"
+    android:outlineSpotShadowColor="@color/todo_card_shadow"
+    android:paddingStart="@dimen/todo_card_padding_start"
+    android:paddingTop="@dimen/todo_card_padding_vertical"
+    android:paddingEnd="@dimen/todo_card_padding_end"
+    android:paddingBottom="@dimen/todo_card_padding_vertical">
+
+    <FrameLayout
+        android:id="@+id/checkBox"
+        android:layout_width="@dimen/todo_check_size"
+        android:layout_height="@dimen/todo_check_size"
+        android:background="@drawable/bg_todo_check_off"
+        android:clickable="true"
+        android:focusable="true">
+
+        <ImageView
+            android:id="@+id/ivCheck"
+            android:layout_width="@dimen/todo_check_icon_size"
+            android:layout_height="@dimen/todo_check_icon_size"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_check_white"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/todo_text_margin_start"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTask"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.App.TodoTask" />
+
+        <TextView
+            android:id="@+id/tvTag"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/todo_tag_margin_top"
+            android:background="@drawable/bg_todo_tag_practice"
+            android:paddingHorizontal="@dimen/todo_tag_padding_horizontal"
+            android:paddingVertical="@dimen/todo_tag_padding_vertical"
+            android:textAppearance="@style/TextAppearance.App.TodoTag"
+            android:textColor="@color/todo_tag_practice_text"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/btnDelete"
+        android:layout_width="@dimen/todo_trash_size"
+        android:layout_height="@dimen/todo_trash_size"
+        android:background="@drawable/bg_todo_trash"
+        android:contentDescription="@string/cd_todo_delete"
+        android:padding="@dimen/todo_trash_padding"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_trash" />
+</LinearLayout>

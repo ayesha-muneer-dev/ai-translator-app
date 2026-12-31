@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Brand -->
+    <color name="primary">#FF0800FF</color>
+    <color name="primary_tint">#1A0800FF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FF252A27</color>
+    <color name="text_language_name">#FF252D29</color>
+    <color name="text_caption">#FF858D88</color>
+    <color name="text_label">#FF66776D</color>
+    <color name="text_hint">#FFA0A6A2</color>
+
+    <!-- Icons -->
+    <color name="icon_back">#FF53615A</color>
+    <color name="icon_chevron">#FF7C8C83</color>
+
+    <!-- Screen background -->
+    <color name="screen_background">#FFFFFFFF</color>
+
+    <!-- Header -->
+    <color name="back_button_background">#B8FFFEFA</color>
+    <color name="back_button_border">#1452695E</color>
+    <color name="back_button_shadow">#12304D3F</color>
+
+    <!-- Language selector -->
+    <color name="language_pill_background">#B8EDF4F0</color>
+    <color name="language_pill_border">#1A769383</color>
+    <color name="flag_tile_background">#FFFFFFFF</color>
+    <color name="flag_tile_shadow">#143A5246</color>
+    <color name="swap_button_shadow">#3D608B75</color>
+
+    <!-- Input card -->
+    <color name="input_card_background">#FFFFFDF8</color>
+    <color name="input_card_border">#14486357</color>
+    <color name="chip_background">#FFEDF2ED</color>
+
+    <!-- Translate button -->
+    <color name="translate_button_shadow">#404B6658</color>
+
+    <!-- Result card -->
+    <color name="result_card_background">#FFFFFFFF</color>
+    <color name="result_card_border">#FF486357</color>
+
+    <!-- Home: hero card -->
+    <color name="home_hero_background">#FFFFFFFF</color>
+    <color name="home_hero_glow">#FFEAF7EE</color>
+    <color name="home_hero_glow_end">#00EAF7EE</color>
+    <color name="home_hero_shadow">#3B2B6F5C</color>
+    <color name="home_hero_label">#CC000000</color>
+    <color name="home_input_background">#FFFFFDF8</color>
+    <color name="home_input_shadow">#211D4F40</color>
+    <color name="home_input_placeholder">#FF697B72</color>
+    <color name="home_mic_button_background">#FFE5EEE8</color>
+    <color name="home_send_button_background">#FF0900FF</color>
+    <color name="icon_hero_mic">#FF5C7668</color>
+
+    <!-- Home: section header -->
+    <color name="home_section_subtitle">#FF89958E</color>
+
+    <!-- Home: feature cards -->
+    <color name="feature_card_border">#B3FFFFFF</color>
+    <color name="feature_card_shadow">#173E5D4F</color>
+    <color name="feature_card_icon_tile">#B8FFFFFF</color>
+    <color name="feature_card_icon_tile_shadow">#1A365B4C</color>
+    <color name="feature_card_arrow_circle">#94FFFFFF</color>
+    <color name="feature_card_description">#FF68776F</color>
+    <color name="feature_card_arrow">#FF5D7167</color>
+
+    <color name="gradient_ai_chat_start">#FF4C5BFF</color>
+    <color name="gradient_ai_chat_end">#FF00D0FF</color>
+    <color name="gradient_talking_start">#FFFFAC7C</color>
+    <color name="gradient_talking_end">#FFFFF0E5</color>
+    <color name="gradient_camera_start">#FF57FFD1</color>
+    <color name="gradient_camera_end">#FFE7FAF3</color>
+    <color name="gradient_dictionary_start">#FF3BD3FF</color>
+    <color name="gradient_dictionary_end">#FFEAF8FB</color>
+    <color name="gradient_document_start">#FFFFE153</color>
+    <color name="gradient_document_end">#FFFFF9DD</color>
+    <color name="gradient_phrases_start">#FF5C65A1</color>
+    <color name="gradient_phrases_end">#FF8C95FF</color>
+
+    <color name="icon_talking_mic">#FFAA6345</color>
+    <color name="icon_camera_card">#FF326B5A</color>
+    <color name="icon_dictionary">#FF34798D</color>
+    <color name="icon_document">#FF8B701E</color>
+    <color name="icon_phrase">#FF5C65A1</color>
+
+    <!-- Home: bottom navigation -->
+    <color name="nav_active">#FF0800FF</color>
+    <color name="nav_inactive">#FF919994</color>
+
+    <!-- Phrasebook -->
+    <color name="pair_pill_background">#CCFFFEFA</color>
+    <color name="pair_pill_border">#14698475</color>
+    <color name="pair_pill_shadow">#0F304D3F</color>
+    <color name="pair_pill_text">#C4000000</color>
+    <color name="guide_banner_border">#C2FFFFFF</color>
+    <color name="guide_banner_icon_tile">#A3FFFFFF</color>
+    <color name="collection_card_background">#B8FFFEFA</color>
+    <color name="collection_card_border">#D1FFFFFF</color>
+    <color name="collection_card_shadow">#123C5447</color>
+    <color name="collection_divider">#14697D72</color>
+    <color name="collection_title">#FF252D29</color>
+    <color name="collection_count">#FF929B96</color>
+    <color name="collection_chevron_tile">#FFEDF4F0</color>
+    <color name="collection_chevron_icon">#FF75867C</color>
+    <color name="collection_tile_travel">#4D6DB97F</color>
+    <color name="collection_tile_hotel">#FFDCEBE2</color>
+    <color name="collection_tile_restaurant">#FFA5DFE5</color>
+    <color name="collection_tile_bar">#FFF4DED7</color>
+    <color name="collection_tile_store">#FFE8E5F4</color>
+
+    <!-- Phrase list (Essentials) -->
+    <color name="icon_search">#FF7E8B83</color>
+    <color name="phrase_accent">#FF0072DF</color>
+    <color name="phrase_text_secondary">#FF5A6B7D</color>
+    <color name="phrase_heading">#FF13202F</color>
+    <color name="phrase_search_border">#FFD4E0E9</color>
+    <color name="phrase_card_border">#CCD4E0E9</color>
+    <color name="phrase_divider">#CCD4E0E9</color>
+    <color name="phrase_tab_active_text">#FFF9FCFE</color>
+
+    <!-- AI chat bot picker -->
+    <color name="icon_bot_arrow">#FF5D7167</color>
+    <color name="gradient_bot_chat_assistant_start">#FFFFAC7C</color>
+    <color name="gradient_bot_chat_assistant_end">#FFFFF0E5</color>
+    <color name="gradient_bot_language_tutor_start">#FF57FFD1</color>
+    <color name="gradient_bot_language_tutor_end">#FFE7FAF3</color>
+    <color name="gradient_bot_grammar_coach_start">#FF3BD3FF</color>
+    <color name="gradient_bot_grammar_coach_end">#FFEAF8FB</color>
+    <color name="gradient_bot_sports_guide_start">#FFCC76BB</color>
+    <color name="gradient_bot_sports_guide_end">#FFFFF3EB</color>
+    <color name="gradient_bot_travel_guide_start">#FF00A0CE</color>
+    <color name="gradient_bot_travel_guide_end">#FFEAF8FB</color>
+    <color name="gradient_bot_business_expert_start">#FFFFAE00</color>
+    <color name="gradient_bot_business_expert_end">#FFFFFFBD</color>
+    <color name="gradient_bot_study_helper_start">#FF0800FF</color>
+    <color name="gradient_bot_study_helper_end">#FFDEDDFF</color>
+    <color name="gradient_bot_cooking_expert_start">#FF63F8D0</color>
+    <color name="gradient_bot_cooking_expert_end">#FFEDFFFA</color>
+
+    <!-- AI chat bot (empty chat) -->
+    <color name="chat_input_border">#FFDCEAE6</color>
+    <color name="chat_input_hint">#80252A2B</color>
+
+    <!-- Conversation -->
+    <color name="conversation_auto">#FF65776D</color>
+    <color name="conversation_badge_background">#FFE9EDE8</color>
+    <color name="conversation_badge_text">#FF65776D</color>
+    <color name="conversation_bubble_incoming">#FFFFFDF8</color>
+    <color name="conversation_bubble_shadow">#24000000</color>
+    <color name="conversation_translation_incoming">#FF7C8981</color>
+    <color name="conversation_translation_outgoing">#FFE4E4E4</color>
+    <color name="conversation_speaker_incoming">#FF7C8981</color>
+    <color name="conversation_hint">#FF7F8983</color>
+    <color name="conversation_en_background">#1F0800FF</color>
+    <color name="conversation_es_background">#FFF3DFD2</color>
+    <color name="conversation_es_circle">#FFCC8B6E</color>
+
+    <!-- Document translator -->
+    <color name="document_subtitle">#FF7D8781</color>
+    <color name="document_upload_background">#ADFFFEFA</color>
+    <color name="document_upload_border">#FFA9C0B4</color>
+    <color name="document_icon_tile">#1A0800FF</color>
+    <color name="document_title">#FF252D29</color>
+    <color name="document_hint">#FF89938D</color>
+
+    <!-- Dictionary -->
+    <color name="icon_dictionary_search">#FF789083</color>
+    <color name="icon_dictionary_voice">#FF6D8076</color>
+    <color name="dictionary_search_background">#D6FFFEFA</color>
+    <color name="dictionary_search_border">#175D7468</color>
+    <color name="dictionary_search_shadow">#0F3F564A</color>
+    <color name="dictionary_search_text">#FFA2AAA5</color>
+    <color name="dictionary_result_label">#FF789083</color>
+    <color name="dictionary_word">#FF252D29</color>
+    <color name="dictionary_phonetic">#FF6B8B79</color>
+    <color name="dictionary_play_shadow">#1A456654</color>
+    <color name="dictionary_card_background">#D6FFFEFA</color>
+    <color name="dictionary_card_border">#1A6D8477</color>
+    <color name="dictionary_card_shadow">#143F564A</color>
+    <color name="dictionary_tablist_background">#FFEDF4F0</color>
+    <color name="dictionary_tab_text">#FF758078</color>
+    <color name="dictionary_tab_shadow">#385B866F</color>
+    <color name="dictionary_pos">#FF5F816E</color>
+    <color name="dictionary_number_border">#FF83A995</color>
+    <color name="dictionary_number_text">#FF587665</color>
+    <color name="dictionary_example">#FF8A948E</color>
+    <color name="dictionary_divider">#1A667B70</color>
+    <color name="dictionary_recent_background">#CCFFFEFA</color>
+    <color name="dictionary_recent_border">#CCFFFFFF</color>
+    <color name="dictionary_recent_shadow">#0D3F564A</color>
+    <color name="dictionary_recent_divider">#1465796E</color>
+    <color name="dictionary_recent_hint">#FF8A938E</color>
+
+    <!-- Translating popup -->
+    <color name="translating_text">#FF0800FF</color>
+
+    <!-- Camera -->
+    <color name="camera_card_top">#FF5A6E62</color>
+    <color name="camera_card_bottom">#FF2F4037</color>
+    <color name="camera_card_glow">#666B8274</color>
+    <color name="camera_card_shadow">#33283A30</color>
+    <color name="camera_frame_corner">#FFFFFFFF</color>
+    <color name="camera_frame_outline">#40FFFFFF</color>
+    <color name="camera_scan_line">#FFE8EFEA</color>
+    <color name="camera_scan_glow">#33FFFFFF</color>
+    <color name="camera_shutter_ring">#FFD3D9D5</color>
+    <color name="camera_hint">#FFFFFFFF</color>
+
+
+    <!-- Saved translation -->
+    <color name="saved_tab_background">#99F4F7F3</color>
+    <color name="saved_tab_text">#FF758078</color>
+    <color name="saved_card_shadow">#143F564A</color>
+    <color name="saved_time">#FF9AA29D</color>
+    <color name="saved_divider">#FFE6EAE6</color>
+    <color name="saved_action_background">#FFEDF2ED</color>
+
+    <!-- Choose language -->
+    <color name="language_row_background">#FFFEFDFA</color>
+    <color name="language_row_selected_end">#FFEEF0FB</color>
+    <color name="language_row_border">#0F486357</color>
+    <color name="language_row_shadow">#143F564A</color>
+    <color name="language_check">#FF6C62E8</color>
+
+    <!-- Mic permission dialog -->
+    <color name="mic_dialog_background">#FFFFFFFF</color>
+    <color name="mic_dialog_title">#FF0A0A0A</color>
+    <color name="mic_dialog_message">#FF1A1A1A</color>
+    <color name="mic_dialog_allow_background">#FF0800FF</color>
+    <color name="mic_dialog_allow_text">#FFFFFFFF</color>
+    <color name="mic_dialog_deny_background">#FFEBEAFE</color>
+    <color name="mic_dialog_deny_text">#FF0800FF</color>
+
+    <!-- Multi translator -->
+    <color name="multi_card_shadow">#1F3F564A</color>
+    <color name="multi_action_text">#FF6C62E8</color>
+    <color name="multi_chip_background">#FFE5ECE8</color>
+    <color name="multi_chip_text">#FF0800FF</color>
+    <color name="multi_result_name">#FF252D29</color>
+
+    <!-- Offline languages -->
+    <color name="offline_count_text">#FF7A8A80</color>
+    <color name="offline_card_shadow">#1F3F564A</color>
+
+    <!-- To-do list -->
+    <color name="todo_add_border">#FFE6E9E2</color>
+    <color name="todo_add_hint">#FF8A938E</color>
+    <color name="todo_plus_icon">#FF7C877F</color>
+    <color name="todo_tab_text">#FF8A948E</color>
+    <color name="todo_card_shadow">#1F3F564A</color>
+    <color name="todo_check_border">#FFA4B3AB</color>
+    <color name="todo_task_done">#FF9AA39D</color>
+    <color name="todo_trash_background">#FFEDF0EC</color>
+    <color name="todo_trash_icon">#FFA2A8A4</color>
+    <color name="todo_tag_practice_bg">#FFDCEAE3</color>
+    <color name="todo_tag_practice_text">#FF4B7A63</color>
+
+    <!-- Notes -->
+    <color name="note_mint">#FFCBFFE3</color>
+    <color name="note_pink">#FFFFBCBC</color>
+    <color name="note_purple">#FFECD1FC</color>
+    <color name="note_dot">#FFA9ABAE</color>
+    <color name="note_body">#FF5B6B61</color>
+    <color name="note_time">#FF8C968F</color>
+    <color name="note_editor_border">#FFA9BDB4</color>
+    <color name="note_editor_divider">#FF8A948E</color>
+
+    <!-- Settings -->
+    <color name="settings_icon_tile">#FFE6EEE9</color>
+    <color name="settings_divider">#FFEEF0EA</color>
+    <color name="settings_card_shadow">#1F3F564A</color>
+
+    <!-- Share app dialog -->
+    <color name="share_dialog_title">#FF0A0A0A</color>
+    <color name="share_dialog_message">#FF4A4A4F</color>
+    <color name="share_dialog_link_text">#FF5C5C60</color>
+
+    <!-- Translation tools sheet -->
+    <color name="tool_sheet_background">#FFFFFFFF</color>
+    <color name="tool_card_stroke">#FFF0EEE4</color>
+    <color name="tool_icon">#FF5A7365</color>
+    <color name="tool_tile_offline">#FFDDE8D8</color>
+    <color name="tool_tile_multi">#FFDCE9E2</color>
+    <color name="tool_tile_notes">#FFF3DDD3</color>
+    <color name="tool_tile_todo">#FFE6E0F0</color>
+
+    <!-- Bottom navigation -->
+    <color name="bottom_nav_stroke">#FFF0EEE4</color>
+    <color name="bottom_nav_shadow">#331F2A24</color>
+
+    <!-- Translation status -->
+    <color name="translation_error">#FFB3261E</color>
+    <color name="translation_status">#FF858D88</color>
+
+    <!-- Delete confirmation dialog -->
+    <color name="delete_dialog_confirm_background">#FFE5383B</color>
+    <color name="delete_dialog_icon_background">#FFFDE8E8</color>
+
+    <color name="splash_progress_start">#FF6C6BE3</color>
+    <color name="splash_progress_end">#FFB074FF</color>
+    <color name="splash_progress_track">#FFEEEEEE</color>
+    <color name="splash_note_text">#FF7A7F7C</color>
+    <color name="onboarding_dot_inactive">#FFD9DBE8</color>
+    <color name="onboarding_tile_medical">#FFFFDEDC</color>
+    <color name="onboarding_tile_essentials">#FFFFE5D8</color>
+    <color name="onboarding_note_red">#FFFEB7B0</color>
+    <color name="onboarding_note_green">#FFCCFCE4</color>
+    <color name="onboarding_note_purple">#FFEBD2FE</color>
+    <color name="onboarding_note_dot">#FF9AA09C</color>
+    <color name="onboarding_skip">#FF7C8497</color>
+    <color name="rate_star_off">#FFE9EAF0</color>
+    <color name="rate_star_on">#FFFFC107</color>
+    <color name="rate_done_disabled">#FFD3D2FF</color>
+    <color name="rate_cancel_text">#FF67766F</color>
+</resources>

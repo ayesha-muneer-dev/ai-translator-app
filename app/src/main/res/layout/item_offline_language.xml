@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/offline_content_margin_horizontal"
+    android:layout_marginTop="@dimen/offline_card_gap"
+    android:background="@drawable/bg_offline_card"
+    android:elevation="@dimen/offline_card_elevation"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:outlineAmbientShadowColor="@color/transparent"
+    android:outlineSpotShadowColor="@color/offline_card_shadow"
+    android:paddingStart="@dimen/offline_card_padding_start"
+    android:paddingTop="@dimen/offline_card_padding_vertical"
+    android:paddingEnd="@dimen/offline_card_padding_end"
+    android:paddingBottom="@dimen/offline_card_padding_vertical">
+
+    <FrameLayout
+        android:layout_width="@dimen/offline_flag_tile"
+        android:layout_height="@dimen/offline_flag_tile"
+        android:background="@drawable/bg_flag_tile">
+
+        <ImageView
+            android:id="@+id/ivFlag"
+            android:layout_width="@dimen/offline_flag_size"
+            android:layout_height="@dimen/offline_flag_size"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/offline_text_margin_start"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.App.LanguageName" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.App.Counter" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="@dimen/offline_action_size"
+        android:layout_height="@dimen/offline_action_size">
+
+        <ImageButton
+            android:id="@+id/btnAction"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_offline_action"
+            android:padding="@dimen/offline_action_padding"
+            android:scaleType="fitCenter" />
+
+        <ProgressBar
+            android:id="@+id/progress"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="8dp"
+            android:visibility="gone" />
+    </FrameLayout>
+</LinearLayout>

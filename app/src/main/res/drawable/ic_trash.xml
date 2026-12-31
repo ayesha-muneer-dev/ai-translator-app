@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="17dp"
+    android:height="17dp"
+    android:viewportWidth="17"
+    android:viewportHeight="17">
+    <path
+        android:pathData="M2.83337 4.95833H14.1667M4.95837 4.95833L5.66671 14.875H11.3334L12.0417 4.95833M6.37504 2.125H10.625L11.3334 4.95833H5.66671L6.37504 2.125Z"
+        android:strokeWidth="1.275"
+        android:strokeColor="@color/todo_trash_icon"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

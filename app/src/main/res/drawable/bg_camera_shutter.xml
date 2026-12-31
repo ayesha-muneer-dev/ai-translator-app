@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <stroke
+                android:width="@dimen/camera_shutter_ring_width"
+                android:color="@color/camera_shutter_ring" />
+        </shape>
+    </item>
+    <item
+        android:bottom="@dimen/camera_shutter_inset"
+        android:left="@dimen/camera_shutter_inset"
+        android:right="@dimen/camera_shutter_inset"
+        android:top="@dimen/camera_shutter_inset">
+        <shape android:shape="oval">
+            <solid android:color="@color/white" />
+        </shape>
+    </item>
+</layer-list>

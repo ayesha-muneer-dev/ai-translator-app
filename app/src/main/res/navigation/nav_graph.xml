@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.main_screens.SplashFragment"
+        android:label="@string/splash_app_name"
+        tools:layout="@layout/fragment_splash" />
+
+    <fragment
+        android:id="@+id/languageSelectFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.selection_screens.LanguageSelectFragment"
+        android:label="@string/choose_language_title"
+        tools:layout="@layout/fragment_language_select" />
+
+    <fragment
+        android:id="@+id/onboardingFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.main_screens.OnboardingFragment"
+        android:label="@string/onboarding_title_1"
+        tools:layout="@layout/fragment_onboarding" />
+
+    <fragment
+        android:id="@+id/cameraFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.section_screens.CameraFragment"
+        android:label="@string/cd_take_photo"
+        tools:layout="@layout/fragment_camera" />
+
+    <fragment
+        android:id="@+id/translatingFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.section_screens.TranslatingFragment"
+        android:label="@string/translating_message"
+        tools:layout="@layout/fragment_translating" />
+
+    <fragment
+        android:id="@+id/dictionaryFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.main_screens.DictionaryFragment"
+        android:label="@string/dictionary_title"
+        tools:layout="@layout/fragment_dictionary" />
+
+    <fragment
+        android:id="@+id/documentTranslatorFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.section_screens.DocumentTranslatorFragment"
+        android:label="@string/document_title"
+        tools:layout="@layout/fragment_document_translator" />
+
+    <fragment
+        android:id="@+id/conversationFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.section_screens.ConversationFragment"
+        android:label="@string/conversation_title"
+        tools:layout="@layout/fragment_conversation" />
+
+    <fragment
+        android:id="@+id/chatBotFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.section_screens.ChatBotFragment"
+        android:label="@string/bot_picker_title"
+        tools:layout="@layout/fragment_chatbot" />
+
+    <fragment
+        android:id="@+id/chatBotPickerFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.selection_screens.ChatBotPickerFragment"
+        android:label="@string/bot_picker_title"
+        tools:layout="@layout/fragment_chatbot_picker" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.main_screens.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/phrasebookFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.main_screens.PhrasebookFragment"
+        android:label="@string/phrasebook_title"
+        tools:layout="@layout/fragment_phrasebook" />
+
+    <fragment
+        android:id="@+id/phraseListFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.section_screens.PhraseListFragment"
+        android:label="@string/phrase_list_title"
+        tools:layout="@layout/fragment_phrase_list" />
+
+    <fragment
+        android:id="@+id/textTranslatorFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.section_screens.TextTranslatorFragment"
+        android:label="@string/text_translator_title"
+        tools:layout="@layout/fragment_text_translator" />
+
+    <fragment
+        android:id="@+id/savedTranslationFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.section_screens.SavedTranslationFragment"
+        android:label="@string/saved_translation_title"
+        tools:layout="@layout/fragment_saved_translation" />
+
+    <fragment
+        android:id="@+id/chooseLanguageFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.selection_screens.ChooseLanguageFragment"
+        android:label="@string/choose_language_title"
+        tools:layout="@layout/fragment_choose_language" />
+
+    <fragment
+        android:id="@+id/multiTranslatorFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.section_screens.MultiTranslatorFragment"
+        android:label="@string/multi_translator_title"
+        tools:layout="@layout/fragment_multi_translator" />
+
+    <fragment
+        android:id="@+id/offlineLanguagesFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.section_screens.OfflineLanguagesFragment"
+        android:label="@string/offline_languages_title"
+        tools:layout="@layout/fragment_offline_languages" />
+
+    <fragment
+        android:id="@+id/todoListFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.section_screens.TodoListFragment"
+        android:label="@string/todo_title"
+        tools:layout="@layout/fragment_todo_list" />
+
+    <fragment
+        android:id="@+id/textNotesFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.section_screens.TextNotesFragment"
+        android:label="@string/notes_title"
+        tools:layout="@layout/fragment_text_notes" />
+
+    <fragment
+        android:id="@+id/newNoteFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.section_screens.NewNoteFragment"
+        android:label="@string/new_note_title"
+        tools:layout="@layout/fragment_new_note" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.aitranslatorpro.main_feature.presentation.main_screens.SettingsFragment"
+        android:label="@string/settings_title"
+        tools:layout="@layout/fragment_settings" />
+</navigation>

@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TextAppearance.App.Title" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_title</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.App.Caption" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/text_caption</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.07</item>
+    </style>
+
+    <style name="TextAppearance.App.LanguageName" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_language_name</item>
+        <item name="android:textColor">@color/text_language_name</item>
+    </style>
+
+    <style name="TextAppearance.App.SectionLabel" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_extrabold</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/text_label</item>
+    </style>
+
+    <style name="TextAppearance.App.Counter" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/text_hint</item>
+    </style>
+
+    <style name="TextAppearance.App.InputText" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="android:textSize">@dimen/text_size_input</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="TextAppearance.App.ResultText" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="android:textSize">@dimen/text_size_result</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="TextAppearance.App.ActionLabel" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/primary</item>
+    </style>
+
+    <style name="TextAppearance.App.TranslateButton" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_extrabold</item>
+        <item name="android:textSize">@dimen/text_size_translate</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <!-- Home -->
+    <style name="TextAppearance.App.HeroLabel" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_extrabold</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/home_hero_label</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <style name="TextAppearance.App.MessagePlaceholder" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_placeholder</item>
+        <item name="android:textColor">@color/home_input_placeholder</item>
+        <item name="android:textColorHint">@color/home_input_placeholder</item>
+    </style>
+
+    <style name="TextAppearance.App.SectionTitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_section_title</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.025</item>
+    </style>
+
+    <style name="TextAppearance.App.SectionSubtitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/home_section_subtitle</item>
+    </style>
+
+    <style name="TextAppearance.App.FeatureTitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_feature_title</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.015</item>
+    </style>
+
+    <style name="TextAppearance.App.FeatureDescription" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/feature_card_description</item>
+    </style>
+
+    <style name="TextAppearance.App.FeatureTitle.Light">
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="TextAppearance.App.FeatureDescription.Light">
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="TextAppearance.App.AiChatTitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_ai_title</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="TextAppearance.App.NavLabel" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/nav_inactive</item>
+    </style>
+
+    <style name="TextAppearance.App.NavLabel.Active">
+        <item name="android:textColor">@color/nav_active</item>
+    </style>
+
+    <!-- Phrasebook -->
+    <style name="TextAppearance.App.PairPill" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_pair_pill</item>
+        <item name="android:textColor">@color/pair_pill_text</item>
+    </style>
+
+    <style name="TextAppearance.App.GuideTitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_guide_title</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="TextAppearance.App.GuideSubtitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="TextAppearance.App.CollectionTitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_collection_title</item>
+        <item name="android:textColor">@color/collection_title</item>
+    </style>
+
+    <style name="TextAppearance.App.CollectionCount" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/collection_count</item>
+    </style>
+
+    <!-- Phrase list (Essentials): Roboto, as in the Figma design -->
+    <style name="TextAppearance.App.PhraseTab" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/text_size_phrase_tab</item>
+        <item name="android:textColor">@color/phrase_text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.App.PhraseTab.Active">
+        <item name="android:textColor">@color/phrase_tab_active_text</item>
+    </style>
+
+    <style name="TextAppearance.App.PhraseListTitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/text_size_phrase_list_title</item>
+        <item name="android:textColor">@color/phrase_heading</item>
+    </style>
+
+    <style name="TextAppearance.App.PhraseCount" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">@dimen/text_size_phrase_count</item>
+        <item name="android:textColor">@color/phrase_text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.App.PhraseSearch" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">@dimen/text_size_phrase_count</item>
+        <item name="android:textColor">@color/phrase_text_secondary</item>
+        <item name="android:textColorHint">@color/phrase_text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.App.PhraseNumber" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/phrase_accent</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextAppearance.App.PhraseCategory" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/phrase_text_secondary</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextAppearance.App.PhraseSource" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/text_size_phrase_source</item>
+        <item name="android:textColor">@color/phrase_text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.App.PhraseTranslation" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/text_size_phrase_translation</item>
+        <item name="android:textColor">@color/phrase_accent</item>
+    </style>
+
+    <style name="TextAppearance.App.PhraseLanguageLabel" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/phrase_text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.App.ChatInput" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_chat_input</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/chat_input_hint</item>
+    </style>
+
+    <style name="TextAppearance.App.ConversationBadge" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_extrabold</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/conversation_badge_text</item>
+    </style>
+
+    <style name="TextAppearance.App.ConversationMessage" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="android:textSize">@dimen/text_size_conversation_message</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.App.ConversationMessage.Light">
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="TextAppearance.App.ConversationTranslation" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/conversation_translation_incoming</item>
+    </style>
+
+    <style name="TextAppearance.App.ConversationTranslation.Light">
+        <item name="android:textColor">@color/conversation_translation_outgoing</item>
+    </style>
+
+    <style name="TextAppearance.App.ConversationLanguage" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.App.ConversationHint" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/conversation_hint</item>
+    </style>
+
+    <style name="TextAppearance.App.ConversationAuto" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/conversation_auto</item>
+    </style>
+
+    <style name="TextAppearance.App.DocumentSubtitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_document_subtitle</item>
+        <item name="android:textColor">@color/document_subtitle</item>
+    </style>
+
+    <style name="TextAppearance.App.DocumentChoose" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_document_choose</item>
+        <item name="android:textColor">@color/document_title</item>
+    </style>
+
+    <style name="TextAppearance.App.DocumentFormats" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/document_hint</item>
+    </style>
+
+    <style name="TextAppearance.App.DocumentBrowse" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="TextAppearance.App.DictionarySearch" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_dictionary_search</item>
+        <item name="android:textColor">@color/dictionary_search_text</item>
+        <item name="android:textColorHint">@color/dictionary_search_text</item>
+    </style>
+
+    <style name="TextAppearance.App.DictionaryResultLabel" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/dictionary_result_label</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextAppearance.App.DictionaryWord" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_dictionary_word</item>
+        <item name="android:textColor">@color/dictionary_word</item>
+        <item name="android:letterSpacing">-0.04</item>
+    </style>
+
+    <style name="TextAppearance.App.DictionaryPhonetic" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="android:textSize">@dimen/text_size_dictionary_phonetic</item>
+        <item name="android:textColor">@color/dictionary_phonetic</item>
+    </style>
+
+    <style name="TextAppearance.App.DictionaryTab" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/dictionary_tab_text</item>
+    </style>
+
+    <style name="TextAppearance.App.DictionaryTab.Active">
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="TextAppearance.App.DictionaryPos" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_dictionary_pos</item>
+        <item name="android:textColor">@color/dictionary_pos</item>
+    </style>
+
+    <style name="TextAppearance.App.DictionaryNumber" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/dictionary_number_text</item>
+    </style>
+
+    <style name="TextAppearance.App.DictionaryDefinition" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_dictionary_definition</item>
+        <item name="android:textColor">@color/dictionary_word</item>
+    </style>
+
+    <style name="TextAppearance.App.DictionaryExample" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/dictionary_example</item>
+    </style>
+
+    <style name="TextAppearance.App.DictionaryRecentTitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_dictionary_recent_title</item>
+        <item name="android:textColor">@color/dictionary_word</item>
+    </style>
+
+    <style name="TextAppearance.App.DictionaryRecentWord" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_dictionary_recent_word</item>
+        <item name="android:textColor">@color/dictionary_word</item>
+    </style>
+
+    <style name="TextAppearance.App.DictionaryRecentHint" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/dictionary_recent_hint</item>
+    </style>
+
+    <style name="TextAppearance.App.Translating" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_translating</item>
+        <item name="android:textColor">@color/translating_text</item>
+    </style>
+
+
+    <style name="TextAppearance.App.CameraHint" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_camera_hint</item>
+        <item name="android:textColor">@color/camera_hint</item>
+    </style>
+
+    <style name="TextAppearance.App.MicDialogTitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/mic_dialog_title_size</item>
+        <item name="android:textColor">@color/mic_dialog_title</item>
+    </style>
+
+    <style name="TextAppearance.App.MicDialogMessage" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/mic_dialog_message_size</item>
+        <item name="android:textColor">@color/mic_dialog_message</item>
+    </style>
+
+    <style name="TextAppearance.App.MicDialogButton" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/mic_dialog_button_text_size</item>
+    </style>
+
+    <!-- Saved translation -->
+    <style name="TextAppearance.App.SavedTab" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="android:textSize">@dimen/text_size_saved_tab</item>
+        <item name="android:textColor">@color/saved_tab_text</item>
+    </style>
+
+    <style name="TextAppearance.App.SavedTab.Active">
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="TextAppearance.App.SavedLabel" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_saved_label</item>
+        <item name="android:textColor">@color/primary</item>
+    </style>
+
+    <style name="TextAppearance.App.SavedTime" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_small</item>
+        <item name="android:textColor">@color/saved_time</item>
+    </style>
+
+    <style name="TextAppearance.App.SavedSource" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_saved_text</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.App.SavedTranslation" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_saved_text</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+
+    <!-- Multi translator -->
+    <style name="TextAppearance.App.MultiInput" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_multi_input</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.App.MultiAction" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_multi_action</item>
+        <item name="android:textColor">@color/multi_action_text</item>
+    </style>
+
+    <style name="TextAppearance.App.MultiSelect" parent="TextAppearance.App.MultiAction">
+        <item name="android:textColor">@color/primary</item>
+    </style>
+
+    <style name="TextAppearance.App.MultiChip" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_multi_chip</item>
+        <item name="android:textColor">@color/multi_chip_text</item>
+    </style>
+
+    <style name="TextAppearance.App.MultiResultName" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_multi_chip</item>
+        <item name="android:textColor">@color/multi_result_name</item>
+    </style>
+
+    <style name="TextAppearance.App.MultiResultText" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_multi_result</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Offline languages -->
+    <style name="TextAppearance.App.OfflineCount" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_offline_count</item>
+        <item name="android:textColor">@color/offline_count_text</item>
+    </style>
+
+    <!-- To-do list -->
+    <style name="TextAppearance.App.TodoTab" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_todo_tab</item>
+        <item name="android:textColor">@color/todo_tab_text</item>
+    </style>
+
+    <style name="TextAppearance.App.TodoTab.Active">
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="TextAppearance.App.TodoTask" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_todo_task</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.App.TodoTask.Done">
+        <item name="android:textColor">@color/todo_task_done</item>
+    </style>
+
+    <style name="TextAppearance.App.TodoTag" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_todo_tag</item>
+    </style>
+
+    <!-- Notes -->
+    <style name="TextAppearance.App.NoteTitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_notes_title</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.App.NoteBody" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_notes_body</item>
+        <item name="android:textColor">@color/note_body</item>
+    </style>
+
+    <style name="TextAppearance.App.NoteTime" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_notes_time</item>
+        <item name="android:textColor">@color/note_time</item>
+    </style>
+
+    <style name="TextAppearance.App.NoteHeading" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_notes_heading</item>
+        <item name="android:textColor">@color/text_label</item>
+    </style>
+
+    <!-- Share app dialog -->
+    <style name="TextAppearance.App.ShareDialogTitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_share_title</item>
+        <item name="android:textColor">@color/share_dialog_title</item>
+    </style>
+
+    <style name="TextAppearance.App.ShareDialogMessage" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_share_message</item>
+        <item name="android:textColor">@color/share_dialog_message</item>
+    </style>
+
+    <style name="TextAppearance.App.ShareDialogLink" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_share_link</item>
+        <item name="android:textColor">@color/share_dialog_link_text</item>
+    </style>
+
+    <!-- Translation tools sheet -->
+    <style name="TextAppearance.App.ToolsTitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_tools_title</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.App.ToolsDescription" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_tools_description</item>
+        <item name="android:textColor">@color/text_caption</item>
+    </style>
+
+    <!-- Bottom navigation -->
+    <style name="TextAppearance.App.BottomNavLabel" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_semibold</item>
+        <item name="android:textSize">@dimen/text_size_bottom_nav</item>
+        <item name="android:textColor">@color/selector_nav_item</item>
+    </style>
+
+    <style name="TextAppearance.App.SplashName" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_splash_name</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.App.SplashNote" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">@dimen/text_size_splash_note</item>
+        <item name="android:textColor">@color/splash_note_text</item>
+    </style>
+
+    <style name="TextAppearance.App.OnboardingTitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.App.OnboardingDescription" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_regular</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/splash_note_text</item>
+    </style>
+
+    <style name="TextAppearance.App.LanguageDone" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/manrope_bold</item>
+        <item name="android:textSize">@dimen/text_size_language_done</item>
+        <item name="android:textColor">@color/primary</item>
+    </style>
+</resources>

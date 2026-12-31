@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".main_feature.presentation.main_screens.PhrasebookFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/phrasebook_padding_horizontal"
+        android:paddingTop="@dimen/screen_padding_top"
+        android:paddingEnd="@dimen/phrasebook_padding_horizontal">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="@dimen/back_button_size"
+                android:layout_height="@dimen/back_button_size"
+                android:background="@drawable/bg_back_button"
+                android:contentDescription="@string/cd_go_back"
+                android:elevation="@dimen/back_button_elevation"
+                android:outlineAmbientShadowColor="@color/transparent"
+                android:outlineSpotShadowColor="@color/back_button_shadow"
+                android:scaleType="center"
+                android:src="@drawable/ic_arrow_left" />
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/phrasebook_title_margin_start"
+                android:layout_weight="1"
+                android:text="@string/phrasebook_title"
+                android:textAppearance="@style/TextAppearance.App.Title" />
+
+            <LinearLayout
+                android:id="@+id/btnLanguagePair"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_pair_pill"
+                android:clickable="true"
+                android:contentDescription="@string/cd_change_language_pair"
+                android:elevation="@dimen/pair_pill_elevation"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:outlineAmbientShadowColor="@color/transparent"
+                android:outlineSpotShadowColor="@color/pair_pill_shadow"
+                android:paddingHorizontal="@dimen/pair_pill_padding_horizontal"
+                android:paddingVertical="@dimen/pair_pill_padding_vertical">
+
+                <ImageView
+                    android:layout_width="@dimen/pair_pill_flag_size"
+                    android:layout_height="@dimen/pair_pill_flag_size"
+                    android:contentDescription="@string/cd_flag"
+                    android:src="@drawable/img_english_flag" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/pair_pill_gap"
+                    android:text="@string/language_code_english"
+                    android:textAppearance="@style/TextAppearance.App.PairPill" />
+
+                <ImageView
+                    android:layout_width="@dimen/chevron_size"
+                    android:layout_height="@dimen/chevron_size"
+                    android:layout_marginStart="@dimen/pair_pill_gap"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_forword" />
+
+                <ImageView
+                    android:layout_width="@dimen/pair_pill_flag_size"
+                    android:layout_height="@dimen/pair_pill_flag_size"
+                    android:layout_marginStart="@dimen/pair_pill_gap"
+                    android:contentDescription="@string/cd_flag"
+                    android:src="@drawable/img_spanish_flag" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/pair_pill_gap"
+                    android:text="@string/language_code_spanish"
+                    android:textAppearance="@style/TextAppearance.App.PairPill" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/phrasebook_padding_horizontal"
+            android:paddingEnd="@dimen/phrasebook_padding_horizontal"
+            android:paddingBottom="16dp">
+
+        <!-- Guide banner -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/phrasebook_gap"
+            android:background="@drawable/bg_guide_banner"
+            android:gravity="center_vertical"
+            android:minHeight="@dimen/guide_banner_min_height"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/guide_banner_padding_horizontal"
+            android:paddingVertical="@dimen/guide_banner_padding_vertical">
+
+            <ImageView
+                android:layout_width="@dimen/guide_banner_tile_size"
+                android:layout_height="@dimen/guide_banner_tile_size"
+                android:background="@drawable/bg_guide_banner_tile"
+                android:importantForAccessibility="no"
+                android:padding="@dimen/guide_banner_tile_padding"
+                android:src="@drawable/ic_book_badge" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/guide_banner_gap"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/phrasebook_guide_title"
+                    android:textAppearance="@style/TextAppearance.App.GuideTitle" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/phrasebook_guide_subtitle"
+                    android:textAppearance="@style/TextAppearance.App.GuideSubtitle" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Collections -->
+        <LinearLayout
+            android:id="@+id/cardCollections"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/phrasebook_gap"
+            android:background="@drawable/bg_collection_card"
+            android:clipToOutline="true"
+            android:divider="@drawable/divider_collection"
+            android:elevation="@dimen/collection_card_elevation"
+            android:orientation="vertical"
+            android:outlineAmbientShadowColor="@color/transparent"
+            android:outlineSpotShadowColor="@color/collection_card_shadow"
+            android:showDividers="middle">
+
+            <LinearLayout
+                android:id="@+id/rowEssentials"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/collection_row_min_height"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/collection_row_padding_horizontal"
+                android:paddingVertical="@dimen/collection_row_padding_vertical">
+
+                <ImageView
+                    android:layout_width="@dimen/collection_tile_size"
+                    android:layout_height="@dimen/collection_tile_size"
+                    android:contentDescription="@string/cd_collection_image"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/img_spring_notebook" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/collection_row_gap"
+                    android:layout_marginEnd="@dimen/collection_row_gap"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/collection_essentials"
+                        android:textAppearance="@style/TextAppearance.App.CollectionTitle" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/collection_text_gap"
+                        android:text="@string/collection_essentials_count"
+                        android:textAppearance="@style/TextAppearance.App.CollectionCount" />
+                </LinearLayout>
+                <ImageView
+                    android:layout_width="@dimen/collection_chevron_tile_size"
+                    android:layout_height="@dimen/collection_chevron_tile_size"
+                    android:background="@drawable/bg_collection_chevron_tile"
+                    android:contentDescription="@string/cd_open_collection"
+                    android:padding="@dimen/collection_chevron_padding"
+                    android:src="@drawable/ic_forword"
+                    android:tint="@color/collection_chevron_icon" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowTravelling"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/collection_row_min_height"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/collection_row_padding_horizontal"
+                android:paddingVertical="@dimen/collection_row_padding_vertical">
+
+                <FrameLayout
+                    android:layout_width="@dimen/collection_tile_size"
+                    android:layout_height="@dimen/collection_tile_size"
+                    android:background="@drawable/bg_collection_tile"
+                    android:backgroundTint="@color/collection_tile_travel">
+
+                    <ImageView
+                        android:layout_width="@dimen/collection_image_travel"
+                        android:layout_height="@dimen/collection_image_travel"
+                        android:layout_gravity="center"
+                        android:contentDescription="@string/cd_collection_image"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/img_travel_guide" />
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/collection_row_gap"
+                    android:layout_marginEnd="@dimen/collection_row_gap"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/collection_travelling"
+                        android:textAppearance="@style/TextAppearance.App.CollectionTitle" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/collection_text_gap"
+                        android:text="@string/collection_travelling_count"
+                        android:textAppearance="@style/TextAppearance.App.CollectionCount" />
+                </LinearLayout>
+                <ImageView
+                    android:layout_width="@dimen/collection_chevron_tile_size"
+                    android:layout_height="@dimen/collection_chevron_tile_size"
+                    android:background="@drawable/bg_collection_chevron_tile"
+                    android:contentDescription="@string/cd_open_collection"
+                    android:padding="@dimen/collection_chevron_padding"
+                    android:src="@drawable/ic_forword"
+                    android:tint="@color/collection_chevron_icon" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowMedical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/collection_row_min_height"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/collection_row_padding_horizontal"
+                android:paddingVertical="@dimen/collection_row_padding_vertical">
+
+                <ImageView
+                    android:layout_width="@dimen/collection_tile_size"
+                    android:layout_height="@dimen/collection_tile_size"
+                    android:contentDescription="@string/cd_collection_image"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/img_first_aid_kit" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/collection_row_gap"
+                    android:layout_marginEnd="@dimen/collection_row_gap"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/collection_medical"
+                        android:textAppearance="@style/TextAppearance.App.CollectionTitle" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/collection_text_gap"
+                        android:text="@string/collection_medical_count"
+                        android:textAppearance="@style/TextAppearance.App.CollectionCount" />
+                </LinearLayout>
+                <ImageView
+                    android:layout_width="@dimen/collection_chevron_tile_size"
+                    android:layout_height="@dimen/collection_chevron_tile_size"
+                    android:background="@drawable/bg_collection_chevron_tile"
+                    android:contentDescription="@string/cd_open_collection"
+                    android:padding="@dimen/collection_chevron_padding"
+                    android:src="@drawable/ic_forword"
+                    android:tint="@color/collection_chevron_icon" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowHotel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/collection_row_min_height"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/collection_row_padding_horizontal"
+                android:paddingVertical="@dimen/collection_row_padding_vertical">
+
+                <FrameLayout
+                    android:layout_width="@dimen/collection_tile_size"
+                    android:layout_height="@dimen/collection_tile_size"
+                    android:background="@drawable/bg_collection_tile"
+                    android:backgroundTint="@color/collection_tile_hotel">
+
+                    <ImageView
+                        android:layout_width="@dimen/collection_image_hotel"
+                        android:layout_height="@dimen/collection_image_hotel"
+                        android:layout_gravity="center"
+                        android:contentDescription="@string/cd_collection_image"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/img_building" />
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/collection_row_gap"
+                    android:layout_marginEnd="@dimen/collection_row_gap"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/collection_hotel"
+                        android:textAppearance="@style/TextAppearance.App.CollectionTitle" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/collection_text_gap"
+                        android:text="@string/collection_hotel_count"
+                        android:textAppearance="@style/TextAppearance.App.CollectionCount" />
+                </LinearLayout>
+                <ImageView
+                    android:layout_width="@dimen/collection_chevron_tile_size"
+                    android:layout_height="@dimen/collection_chevron_tile_size"
+                    android:background="@drawable/bg_collection_chevron_tile"
+                    android:contentDescription="@string/cd_open_collection"
+                    android:padding="@dimen/collection_chevron_padding"
+                    android:src="@drawable/ic_forword"
+                    android:tint="@color/collection_chevron_icon" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowRestaurant"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/collection_row_min_height"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/collection_row_padding_horizontal"
+                android:paddingVertical="@dimen/collection_row_padding_vertical">
+
+                <FrameLayout
+                    android:layout_width="@dimen/collection_tile_size"
+                    android:layout_height="@dimen/collection_tile_size"
+                    android:background="@drawable/bg_collection_tile"
+                    android:backgroundTint="@color/collection_tile_restaurant">
+
+                    <ImageView
+                        android:layout_width="@dimen/collection_image_restaurant_width"
+                        android:layout_height="@dimen/collection_image_restaurant_height"
+                        android:layout_gravity="center"
+                        android:contentDescription="@string/cd_collection_image"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/img_restaurant" />
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/collection_row_gap"
+                    android:layout_marginEnd="@dimen/collection_row_gap"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/collection_restaurant"
+                        android:textAppearance="@style/TextAppearance.App.CollectionTitle" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/collection_text_gap"
+                        android:text="@string/collection_restaurant_count"
+                        android:textAppearance="@style/TextAppearance.App.CollectionCount" />
+                </LinearLayout>
+                <ImageView
+                    android:layout_width="@dimen/collection_chevron_tile_size"
+                    android:layout_height="@dimen/collection_chevron_tile_size"
+                    android:background="@drawable/bg_collection_chevron_tile"
+                    android:contentDescription="@string/cd_open_collection"
+                    android:padding="@dimen/collection_chevron_padding"
+                    android:src="@drawable/ic_forword"
+                    android:tint="@color/collection_chevron_icon" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/collection_row_min_height"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/collection_row_padding_horizontal"
+                android:paddingVertical="@dimen/collection_row_padding_vertical">
+
+                <FrameLayout
+                    android:layout_width="@dimen/collection_tile_size"
+                    android:layout_height="@dimen/collection_tile_size"
+                    android:background="@drawable/bg_collection_tile"
+                    android:backgroundTint="@color/collection_tile_bar">
+
+                    <ImageView
+                        android:layout_width="@dimen/collection_image_bar"
+                        android:layout_height="@dimen/collection_image_bar"
+                        android:layout_gravity="center"
+                        android:contentDescription="@string/cd_collection_image"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/img_takeaway" />
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/collection_row_gap"
+                    android:layout_marginEnd="@dimen/collection_row_gap"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/collection_bar"
+                        android:textAppearance="@style/TextAppearance.App.CollectionTitle" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/collection_text_gap"
+                        android:text="@string/collection_bar_count"
+                        android:textAppearance="@style/TextAppearance.App.CollectionCount" />
+                </LinearLayout>
+                <ImageView
+                    android:layout_width="@dimen/collection_chevron_tile_size"
+                    android:layout_height="@dimen/collection_chevron_tile_size"
+                    android:background="@drawable/bg_collection_chevron_tile"
+                    android:contentDescription="@string/cd_open_collection"
+                    android:padding="@dimen/collection_chevron_padding"
+                    android:src="@drawable/ic_forword"
+                    android:tint="@color/collection_chevron_icon" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rowStore"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/collection_row_min_height"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/collection_row_padding_horizontal"
+                android:paddingVertical="@dimen/collection_row_padding_vertical">
+
+                <FrameLayout
+                    android:layout_width="@dimen/collection_tile_size"
+                    android:layout_height="@dimen/collection_tile_size"
+                    android:background="@drawable/bg_collection_tile"
+                    android:backgroundTint="@color/collection_tile_store">
+
+                    <ImageView
+                        android:layout_width="@dimen/collection_image_store"
+                        android:layout_height="@dimen/collection_image_store"
+                        android:layout_gravity="center"
+                        android:contentDescription="@string/cd_collection_image"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/img_ice_cream_shop" />
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/collection_row_gap"
+                    android:layout_marginEnd="@dimen/collection_row_gap"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/collection_store"
+                        android:textAppearance="@style/TextAppearance.App.CollectionTitle" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/collection_text_gap"
+                        android:text="@string/collection_store_count"
+                        android:textAppearance="@style/TextAppearance.App.CollectionCount" />
+                </LinearLayout>
+                <ImageView
+                    android:layout_width="@dimen/collection_chevron_tile_size"
+                    android:layout_height="@dimen/collection_chevron_tile_size"
+                    android:background="@drawable/bg_collection_chevron_tile"
+                    android:contentDescription="@string/cd_open_collection"
+                    android:padding="@dimen/collection_chevron_padding"
+                    android:src="@drawable/ic_forword"
+                    android:tint="@color/collection_chevron_icon" />
+            </LinearLayout>
+        </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

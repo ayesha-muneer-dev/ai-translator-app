@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    tools:context=".main_feature.presentation.selection_screens.ChatBotPickerFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/phrasebook_padding_horizontal"
+        android:paddingTop="@dimen/screen_padding_top"
+        android:paddingEnd="@dimen/phrasebook_padding_horizontal"
+        android:paddingBottom="@dimen/screen_padding_bottom">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="@dimen/back_button_size"
+                android:layout_height="@dimen/back_button_size"
+                android:background="@drawable/bg_back_button"
+                android:contentDescription="@string/cd_go_back"
+                android:elevation="@dimen/back_button_elevation"
+                android:outlineAmbientShadowColor="@color/transparent"
+                android:outlineSpotShadowColor="@color/back_button_shadow"
+                android:scaleType="center"
+                android:src="@drawable/ic_arrow_left" />
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/phrasebook_title_margin_start"
+                android:layout_weight="1"
+                android:text="@string/bot_picker_title"
+                android:textAppearance="@style/TextAppearance.App.Title" />
+        </LinearLayout>
+
+        <!-- Bot grid -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/bot_grid_margin_horizontal"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/feature_card_row_gap"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:divider="@drawable/divider_phrase_tab"
+                android:orientation="horizontal"
+                android:showDividers="middle">
+
+                <FrameLayout
+                    android:id="@+id/cardChatAssistant"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/feature_card_min_height"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_bot_chat_assistant"
+                    android:clickable="true"
+                    android:clipToOutline="true"
+                    android:contentDescription="@string/cd_open_bot"
+                    android:elevation="@dimen/feature_card_elevation"
+                    android:focusable="true"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/feature_card_shadow">
+
+                    <ImageView
+                        android:layout_width="@dimen/bot_chat_assistant_image_width"
+                        android:layout_height="@dimen/bot_chat_assistant_image_height"
+                        android:layout_marginStart="@dimen/bot_chat_assistant_image_margin_start"
+                        android:layout_marginTop="@dimen/bot_chat_assistant_image_margin_top"
+                        android:importantForAccessibility="no"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/img_bot_chat_assistant" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/feature_card_padding">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:maxLines="1"
+                            android:text="@string/bot_chat_assistant"
+                            android:textAppearance="@style/TextAppearance.App.FeatureTitle" />
+
+                        <ImageView
+                            android:layout_width="@dimen/bot_arrow_chip_size"
+                            android:layout_height="@dimen/bot_arrow_chip_size"
+                            android:background="@drawable/bg_feature_arrow_circle"
+                            android:importantForAccessibility="no"
+                            android:padding="@dimen/bot_arrow_chip_padding"
+                            android:src="@drawable/ic_arrow_chip" />
+                    </LinearLayout>
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/cardLanguageTutor"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/feature_card_min_height"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_bot_language_tutor"
+                    android:clickable="true"
+                    android:clipToOutline="true"
+                    android:contentDescription="@string/cd_open_bot"
+                    android:elevation="@dimen/feature_card_elevation"
+                    android:focusable="true"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/feature_card_shadow">
+
+                    <ImageView
+                        android:layout_width="@dimen/bot_language_tutor_image_width"
+                        android:layout_height="@dimen/bot_language_tutor_image_height"
+                        android:layout_marginStart="@dimen/bot_language_tutor_image_margin_start"
+                        android:layout_marginTop="@dimen/bot_language_tutor_image_margin_top"
+                        android:importantForAccessibility="no"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/img_bot_language_tutor" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/feature_card_padding">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:maxLines="1"
+                            android:text="@string/bot_language_tutor"
+                            android:textAppearance="@style/TextAppearance.App.FeatureTitle" />
+
+                        <ImageView
+                            android:layout_width="@dimen/bot_arrow_chip_size"
+                            android:layout_height="@dimen/bot_arrow_chip_size"
+                            android:background="@drawable/bg_feature_arrow_circle"
+                            android:importantForAccessibility="no"
+                            android:padding="@dimen/bot_arrow_chip_padding"
+                            android:src="@drawable/ic_arrow_chip" />
+                    </LinearLayout>
+                </FrameLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/feature_card_row_gap"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:divider="@drawable/divider_phrase_tab"
+                android:orientation="horizontal"
+                android:showDividers="middle">
+
+                <FrameLayout
+                    android:id="@+id/cardGrammarCoach"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/feature_card_min_height"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_bot_grammar_coach"
+                    android:clickable="true"
+                    android:clipToOutline="true"
+                    android:contentDescription="@string/cd_open_bot"
+                    android:elevation="@dimen/feature_card_elevation"
+                    android:focusable="true"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/feature_card_shadow">
+
+                    <ImageView
+                        android:layout_width="@dimen/bot_grammar_coach_image_width"
+                        android:layout_height="@dimen/bot_grammar_coach_image_height"
+                        android:layout_marginStart="@dimen/bot_grammar_coach_image_margin_start"
+                        android:layout_marginTop="@dimen/bot_grammar_coach_image_margin_top"
+                        android:importantForAccessibility="no"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/img_bot_grammar_coach" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/feature_card_padding">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:maxLines="1"
+                            android:text="@string/bot_grammar_coach"
+                            android:textAppearance="@style/TextAppearance.App.FeatureTitle" />
+
+                        <ImageView
+                            android:layout_width="@dimen/bot_arrow_chip_size"
+                            android:layout_height="@dimen/bot_arrow_chip_size"
+                            android:background="@drawable/bg_feature_arrow_circle"
+                            android:importantForAccessibility="no"
+                            android:padding="@dimen/bot_arrow_chip_padding"
+                            android:src="@drawable/ic_arrow_chip" />
+                    </LinearLayout>
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/cardSportsGuide"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/feature_card_min_height"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_bot_sports_guide"
+                    android:clickable="true"
+                    android:clipToOutline="true"
+                    android:contentDescription="@string/cd_open_bot"
+                    android:elevation="@dimen/feature_card_elevation"
+                    android:focusable="true"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/feature_card_shadow">
+
+                    <ImageView
+                        android:layout_width="@dimen/bot_sports_guide_image_width"
+                        android:layout_height="@dimen/bot_sports_guide_image_height"
+                        android:layout_marginStart="@dimen/bot_sports_guide_image_margin_start"
+                        android:layout_marginTop="@dimen/bot_sports_guide_image_margin_top"
+                        android:importantForAccessibility="no"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/img_bot_sports_guide" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/feature_card_padding">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:maxLines="1"
+                            android:text="@string/bot_sports_guide"
+                            android:textAppearance="@style/TextAppearance.App.FeatureTitle" />
+
+                        <ImageView
+                            android:layout_width="@dimen/bot_arrow_chip_size"
+                            android:layout_height="@dimen/bot_arrow_chip_size"
+                            android:background="@drawable/bg_feature_arrow_circle"
+                            android:importantForAccessibility="no"
+                            android:padding="@dimen/bot_arrow_chip_padding"
+                            android:src="@drawable/ic_arrow_chip" />
+                    </LinearLayout>
+                </FrameLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/feature_card_row_gap"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:divider="@drawable/divider_phrase_tab"
+                android:orientation="horizontal"
+                android:showDividers="middle">
+
+                <FrameLayout
+                    android:id="@+id/cardTravelGuide"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/feature_card_min_height"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_bot_travel_guide"
+                    android:clickable="true"
+                    android:clipToOutline="true"
+                    android:contentDescription="@string/cd_open_bot"
+                    android:elevation="@dimen/feature_card_elevation"
+                    android:focusable="true"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/feature_card_shadow">
+
+                    <ImageView
+                        android:layout_width="@dimen/bot_travel_guide_image_width"
+                        android:layout_height="@dimen/bot_travel_guide_image_height"
+                        android:layout_marginStart="@dimen/bot_travel_guide_image_margin_start"
+                        android:layout_marginTop="@dimen/bot_travel_guide_image_margin_top"
+                        android:importantForAccessibility="no"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/img_travel_guide" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/feature_card_padding">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:maxLines="1"
+                            android:text="@string/bot_travel_guide"
+                            android:textAppearance="@style/TextAppearance.App.FeatureTitle" />
+
+                        <ImageView
+                            android:layout_width="@dimen/bot_arrow_chip_size"
+                            android:layout_height="@dimen/bot_arrow_chip_size"
+                            android:background="@drawable/bg_feature_arrow_circle"
+                            android:importantForAccessibility="no"
+                            android:padding="@dimen/bot_arrow_chip_padding"
+                            android:src="@drawable/ic_arrow_chip" />
+                    </LinearLayout>
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/cardBusinessExpert"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/feature_card_min_height"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_bot_business_expert"
+                    android:clickable="true"
+                    android:clipToOutline="true"
+                    android:contentDescription="@string/cd_open_bot"
+                    android:elevation="@dimen/feature_card_elevation"
+                    android:focusable="true"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/feature_card_shadow">
+
+                    <ImageView
+                        android:layout_width="@dimen/bot_business_expert_image_width"
+                        android:layout_height="@dimen/bot_business_expert_image_height"
+                        android:layout_marginStart="@dimen/bot_business_expert_image_margin_start"
+                        android:layout_marginTop="@dimen/bot_business_expert_image_margin_top"
+                        android:importantForAccessibility="no"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/img_bot_business_expert" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/feature_card_padding">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:maxLines="1"
+                            android:text="@string/bot_business_expert"
+                            android:textAppearance="@style/TextAppearance.App.FeatureTitle" />
+
+                        <ImageView
+                            android:layout_width="@dimen/bot_arrow_chip_size"
+                            android:layout_height="@dimen/bot_arrow_chip_size"
+                            android:background="@drawable/bg_feature_arrow_circle"
+                            android:importantForAccessibility="no"
+                            android:padding="@dimen/bot_arrow_chip_padding"
+                            android:src="@drawable/ic_arrow_chip" />
+                    </LinearLayout>
+                </FrameLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/feature_card_row_gap"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:divider="@drawable/divider_phrase_tab"
+                android:orientation="horizontal"
+                android:showDividers="middle">
+
+                <FrameLayout
+                    android:id="@+id/cardStudyHelper"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/feature_card_min_height"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_bot_study_helper"
+                    android:clickable="true"
+                    android:clipToOutline="true"
+                    android:contentDescription="@string/cd_open_bot"
+                    android:elevation="@dimen/feature_card_elevation"
+                    android:focusable="true"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/feature_card_shadow">
+
+                    <ImageView
+                        android:layout_width="@dimen/bot_study_helper_image_width"
+                        android:layout_height="@dimen/bot_study_helper_image_height"
+                        android:layout_marginStart="@dimen/bot_study_helper_image_margin_start"
+                        android:layout_marginTop="@dimen/bot_study_helper_image_margin_top"
+                        android:importantForAccessibility="no"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/img_bot_study_helper" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/feature_card_padding">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:maxLines="1"
+                            android:text="@string/bot_study_helper"
+                            android:textAppearance="@style/TextAppearance.App.FeatureTitle" />
+
+                        <ImageView
+                            android:layout_width="@dimen/bot_arrow_chip_size"
+                            android:layout_height="@dimen/bot_arrow_chip_size"
+                            android:background="@drawable/bg_feature_arrow_circle"
+                            android:importantForAccessibility="no"
+                            android:padding="@dimen/bot_arrow_chip_padding"
+                            android:src="@drawable/ic_arrow_chip" />
+                    </LinearLayout>
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/cardCookingExpert"
+                    android:layout_width="0dp"
+                    android:layout_height="@dimen/feature_card_min_height"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_bot_cooking_expert"
+                    android:clickable="true"
+                    android:clipToOutline="true"
+                    android:contentDescription="@string/cd_open_bot"
+                    android:elevation="@dimen/feature_card_elevation"
+                    android:focusable="true"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/feature_card_shadow">
+
+                    <ImageView
+                        android:layout_width="@dimen/bot_cooking_expert_image_width"
+                        android:layout_height="@dimen/bot_cooking_expert_image_height"
+                        android:layout_marginStart="@dimen/bot_cooking_expert_image_margin_start"
+                        android:layout_marginTop="@dimen/bot_cooking_expert_image_margin_top"
+                        android:importantForAccessibility="no"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/img_bot_cooking_expert" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:padding="@dimen/feature_card_padding">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:maxLines="1"
+                            android:text="@string/bot_cooking_expert"
+                            android:textAppearance="@style/TextAppearance.App.FeatureTitle" />
+
+                        <ImageView
+                            android:layout_width="@dimen/bot_arrow_chip_size"
+                            android:layout_height="@dimen/bot_arrow_chip_size"
+                            android:background="@drawable/bg_feature_arrow_circle"
+                            android:importantForAccessibility="no"
+                            android:padding="@dimen/bot_arrow_chip_padding"
+                            android:src="@drawable/ic_arrow_chip" />
+                    </LinearLayout>
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

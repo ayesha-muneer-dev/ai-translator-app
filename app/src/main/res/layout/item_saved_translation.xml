@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/saved_card_gap"
+    android:background="@drawable/bg_saved_card"
+    android:elevation="@dimen/saved_card_elevation"
+    android:orientation="vertical"
+    android:outlineAmbientShadowColor="@color/transparent"
+    android:outlineSpotShadowColor="@color/saved_card_shadow"
+    android:padding="@dimen/saved_card_padding">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvSourceLanguage"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textAppearance="@style/TextAppearance.App.SavedLabel" />
+
+        <TextView
+            android:id="@+id/tvTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.App.SavedTime" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvSourceText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/saved_text_gap"
+        android:textAppearance="@style/TextAppearance.App.SavedSource" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/collection_divider_height"
+        android:layout_marginTop="@dimen/saved_divider_gap"
+        android:background="@color/saved_divider" />
+
+    <TextView
+        android:id="@+id/tvTargetLanguage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/saved_divider_gap"
+        android:textAppearance="@style/TextAppearance.App.SavedLabel" />
+
+    <TextView
+        android:id="@+id/tvTranslatedText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/saved_text_gap"
+        android:textAppearance="@style/TextAppearance.App.SavedTranslation" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/saved_divider_gap"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/btnListen"
+            android:layout_width="@dimen/saved_action_size"
+            android:layout_height="@dimen/saved_action_size"
+            android:background="@drawable/bg_saved_action"
+            android:contentDescription="@string/cd_play_pronunciation"
+            android:padding="@dimen/saved_action_padding"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_listen"
+            android:tint="@color/primary" />
+
+        <ImageButton
+            android:id="@+id/btnCopy"
+            android:layout_width="@dimen/saved_action_size"
+            android:layout_height="@dimen/saved_action_size"
+            android:layout_marginStart="@dimen/saved_action_gap"
+            android:background="@drawable/bg_saved_action"
+            android:contentDescription="@string/cd_copy_translation"
+            android:padding="@dimen/saved_action_padding"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_copy"
+            android:tint="@color/primary" />
+    </LinearLayout>
+</LinearLayout>

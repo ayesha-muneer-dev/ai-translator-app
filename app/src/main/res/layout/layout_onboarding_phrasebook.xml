@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="340dp"
+    android:clipChildren="false">
+
+    <LinearLayout style="@style/OnboardingRow" android:layout_marginStart="52dp" android:layout_marginTop="11dp">
+        <FrameLayout style="@style/OnboardingTile" android:backgroundTint="@color/collection_tile_hotel">
+            <ImageView style="@style/OnboardingTileImage" android:src="@drawable/img_building" />
+        </FrameLayout>
+        <LinearLayout style="@style/OnboardingRowText">
+            <TextView style="@style/OnboardingRowTitle" android:text="@string/collection_hotel" />
+            <TextView android:id="@+id/tvCount1" style="@style/OnboardingRowCount" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout style="@style/OnboardingRow" android:layout_marginStart="166dp" android:layout_marginTop="73dp">
+        <FrameLayout style="@style/OnboardingTile" android:backgroundTint="@color/collection_tile_travel">
+            <ImageView style="@style/OnboardingTileImage" android:src="@drawable/img_travel_guide" />
+        </FrameLayout>
+        <LinearLayout style="@style/OnboardingRowText">
+            <TextView style="@style/OnboardingRowTitle" android:text="@string/collection_travelling" />
+            <TextView android:id="@+id/tvCount2" style="@style/OnboardingRowCount" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout style="@style/OnboardingRow" android:layout_marginStart="52dp" android:layout_marginTop="139dp">
+        <FrameLayout style="@style/OnboardingTile" android:backgroundTint="@color/onboarding_tile_medical">
+            <ImageView style="@style/OnboardingTileImage" android:src="@drawable/img_first_aid_kit" />
+        </FrameLayout>
+        <LinearLayout style="@style/OnboardingRowText">
+            <TextView style="@style/OnboardingRowTitle" android:text="@string/collection_medical" />
+            <TextView android:id="@+id/tvCount3" style="@style/OnboardingRowCount" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout style="@style/OnboardingRow" android:layout_marginStart="157dp" android:layout_marginTop="204dp">
+        <FrameLayout style="@style/OnboardingTile" android:backgroundTint="@color/onboarding_tile_essentials">
+            <ImageView style="@style/OnboardingTileImage" android:src="@drawable/img_spring_notebook" />
+        </FrameLayout>
+        <LinearLayout style="@style/OnboardingRowText">
+            <TextView style="@style/OnboardingRowTitle" android:text="@string/collection_essentials" />
+            <TextView android:id="@+id/tvCount4" style="@style/OnboardingRowCount" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout style="@style/OnboardingRow" android:layout_marginStart="70dp" android:layout_marginTop="273dp">
+        <FrameLayout style="@style/OnboardingTile" android:backgroundTint="@color/collection_tile_bar">
+            <ImageView style="@style/OnboardingTileImage" android:src="@drawable/img_takeaway" />
+        </FrameLayout>
+        <LinearLayout style="@style/OnboardingRowText">
+            <TextView style="@style/OnboardingRowTitle" android:text="@string/collection_bar" />
+            <TextView android:id="@+id/tvCount5" style="@style/OnboardingRowCount" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="340dp"
+    android:clipChildren="false">
+
+    <FrameLayout
+        android:layout_width="145dp"
+        android:layout_height="130dp"
+        android:layout_marginStart="44dp"
+        android:layout_marginTop="3dp"
+        android:background="@drawable/bg_onb_note_red">
+
+        <View
+            android:layout_width="6dp"
+            android:layout_height="6dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="12dp"
+            android:background="@drawable/bg_onb_note_dot" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginEnd="24dp"
+            android:fontFamily="@font/manrope_bold"
+            android:text="@string/note_two_title"
+            android:textColor="@color/text_primary"
+            android:textSize="9sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="36dp"
+            android:layout_marginEnd="10dp"
+            android:fontFamily="@font/manrope_regular"
+            android:text="@string/note_two_body"
+            android:textColor="#80252A27"
+            android:textSize="9sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:layout_marginStart="12dp"
+            android:layout_marginBottom="12dp"
+            android:fontFamily="@font/manrope_regular"
+            android:text="@string/note_two_time"
+            android:textColor="#66252A27"
+            android:textSize="6sp" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="145dp"
+        android:layout_height="130dp"
+        android:layout_marginStart="171dp"
+        android:layout_marginTop="98dp"
+        android:background="@drawable/bg_onb_note_green">
+
+        <View
+            android:layout_width="6dp"
+            android:layout_height="6dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="12dp"
+            android:background="@drawable/bg_onb_note_dot" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginEnd="24dp"
+            android:fontFamily="@font/manrope_bold"
+            android:text="@string/note_one_title"
+            android:textColor="@color/text_primary"
+            android:textSize="9sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="36dp"
+            android:layout_marginEnd="10dp"
+            android:fontFamily="@font/manrope_regular"
+            android:text="@string/note_one_body"
+            android:textColor="#80252A27"
+            android:textSize="9sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:layout_marginStart="12dp"
+            android:layout_marginBottom="12dp"
+            android:fontFamily="@font/manrope_regular"
+            android:text="@string/note_one_time"
+            android:textColor="#66252A27"
+            android:textSize="6sp" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="145dp"
+        android:layout_height="139dp"
+        android:layout_marginStart="44dp"
+        android:layout_marginTop="184dp"
+        android:background="@drawable/bg_onb_note_purple">
+
+        <View
+            android:layout_width="6dp"
+            android:layout_height="6dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="12dp"
+            android:background="@drawable/bg_onb_note_dot" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginEnd="24dp"
+            android:fontFamily="@font/manrope_bold"
+            android:text="@string/note_three_title"
+            android:textColor="@color/text_primary"
+            android:textSize="9sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="36dp"
+            android:layout_marginEnd="10dp"
+            android:fontFamily="@font/manrope_regular"
+            android:text="@string/note_three_body"
+            android:textColor="#80252A27"
+            android:textSize="9sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:layout_marginStart="12dp"
+            android:layout_marginBottom="12dp"
+            android:fontFamily="@font/manrope_regular"
+            android:text="@string/note_three_time"
+            android:textColor="#66252A27"
+            android:textSize="6sp" />
+    </FrameLayout>
+
+</FrameLayout>

@@ -1,0 +1,389 @@
+<resources>
+    <string name="app_name">AI Translator</string>
+
+    <!-- Home: hero card -->
+    <string name="home_instant_translation">Instant translation</string>
+    <string name="home_message_placeholder">Type your message...</string>
+    <string name="cd_use_voice_input">Use voice input</string>
+    <string name="cd_send_message">Send message</string>
+
+    <!-- Home: explore features -->
+    <string name="home_explore_features">Explore features</string>
+    <string name="home_explore_features_subtitle">Everything you need to understand and connect</string>
+
+    <string name="feature_ai_chat_bot">AI chat bot</string>
+    <string name="feature_ai_chat_bot_description">Ask, translate and practice naturally</string>
+    <string name="feature_talking_translator">Talking translator</string>
+    <string name="feature_talking_translator_description">Speak and hear instant translations</string>
+    <string name="feature_camera">Camera</string>
+    <string name="feature_camera_description">Scan signs, menus and printed text</string>
+    <string name="feature_dictionary">Dictionary</string>
+    <string name="feature_dictionary_description">Definitions, examples</string>
+    <string name="feature_document_translator">Document translator</string>
+    <string name="feature_document_translator_description">Translate PDF, DOCX and TXT files</string>
+    <string name="feature_phrases">Phrases</string>
+    <string name="feature_phrases_description">Save useful words and expressions</string>
+    <string name="cd_robot">AI assistant robot</string>
+    <string name="cd_open_feature">Open feature</string>
+
+    <!-- Home: bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_dictionary">Dictionary</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Text translator: header -->
+    <string name="text_translator_title">Text translator</string>
+    <string name="cd_go_back">Go back</string>
+
+    <!-- Text translator: language selector -->
+    <string name="language_from">From</string>
+    <string name="language_to">To</string>
+    <string name="language_english">English</string>
+    <string name="language_spanish">Spanish</string>
+    <string name="cd_select_source_language">Select source language</string>
+    <string name="cd_select_target_language">Select target language</string>
+    <string name="cd_swap_languages">Swap languages</string>
+    <string name="cd_flag">Language flag</string>
+
+    <!-- Text translator: input card -->
+    <string name="auto_detected">Auto-detected</string>
+    <string name="input_placeholder_text">Where is the nearest train station?</string>
+    <string name="input_counter_placeholder">35 / 5,000</string>
+    <string name="cd_source_text">Text to translate</string>
+    <string name="cd_open_camera">Open camera</string>
+    <string name="cd_choose_image">Choose image</string>
+    <string name="cd_use_microphone">Use microphone</string>
+    <string name="action_translate">Translate</string>
+
+    <!-- Text translator: result card -->
+    <string name="result_placeholder_text">¿Dónde está la estación de tren más cercana?</string>
+    <string name="cd_favorite_translation">Favorite translation</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_listen">Listen</string>
+    <string name="action_share">Share</string>
+
+    <!-- Phrasebook -->
+    <string name="phrasebook_title">PhraseBook</string>
+    <string name="language_code_english">En</string>
+    <string name="language_code_spanish">Sp</string>
+    <string name="cd_change_language_pair">Change language pair</string>
+    <string name="phrasebook_guide_title">Your everyday language guide</string>
+    <string name="phrasebook_guide_subtitle">7 collections · 173 essential phrases</string>
+    <string name="collection_essentials">Essentials</string>
+    <string name="collection_essentials_count">31 phrases</string>
+    <string name="collection_travelling">While Travelling</string>
+    <string name="collection_travelling_count">36 phrases</string>
+    <string name="collection_medical">Help &amp; Medical</string>
+    <string name="collection_medical_count">25 phrases</string>
+    <string name="collection_hotel">At the Hotel</string>
+    <string name="collection_hotel_count">19 phrases</string>
+    <string name="collection_restaurant">At the Restaurant</string>
+    <string name="collection_restaurant_count">25 phrases</string>
+    <string name="collection_bar">At the Bar</string>
+    <string name="collection_bar_count">19 phrases</string>
+    <string name="collection_store">At the Store</string>
+    <string name="collection_store_count">18 phrases</string>
+    <string name="cd_collection_image">Collection image</string>
+    <string name="cd_open_collection">Open collection</string>
+
+    <!-- Phrase list (Essentials) -->
+    <string name="phrase_list_title">Essentials</string>
+    <string name="category_greeting">Greeting</string>
+    <string name="category_language">Language</string>
+    <string name="category_money">Money</string>
+    <string name="category_general">General</string>
+    <string name="category_basics">Basics</string>
+    <string name="phrase_search_hint">Search phrases</string>
+    <string name="cd_search_phrases">Search phrases</string>
+    <string name="cd_save_phrase">Save phrase</string>
+    <string name="cd_play_pronunciation">Play pronunciation</string>
+    <string name="cd_copy_translation">Copy translation</string>
+    <string name="cd_share_phrase">Share phrase</string>
+
+    <!-- AI chat bot picker -->
+    <string name="bot_picker_title">AI chat Bot</string>
+    <string name="cd_open_bot">Open bot</string>
+    <string name="bot_chat_assistant">Chat Assistant</string>
+    <string name="bot_language_tutor">Language Tutor</string>
+    <string name="bot_grammar_coach">Grammar Coach</string>
+    <string name="bot_sports_guide">Sports Guide</string>
+    <string name="bot_travel_guide">Travel Guide</string>
+    <string name="bot_business_expert">Business Expert</string>
+    <string name="bot_study_helper">Study Helper</string>
+    <string name="bot_cooking_expert">Cooking Expert</string>
+
+    <!-- AI chat bot (empty chat) -->
+    <string name="chat_message_hint">Message</string>
+    <string name="cd_chat_robot">AI chat bot illustration</string>
+    <string name="cd_message_input">Message</string>
+    <string name="cd_send_chat_message">Send message</string>
+
+    <!-- Conversation -->
+    <string name="conversation_title">Talking Translator</string>
+    <string name="conversation_tap_english">Tap to speak</string>
+    <string name="conversation_auto">Auto</string>
+    <string name="conversation_same_language">Pick two different languages.</string>
+    <string name="cd_open_chat_history">Open conversation history</string>
+    <string name="cd_conversation_illustration">Voice conversation illustration</string>
+    <string name="cd_speak_english">Speak in the first language</string>
+    <string name="cd_speak_spanish">Speak in the second language</string>
+    <string name="cd_play_message">Play message</string>
+
+    <!-- Document translator -->
+    <string name="document_title">Document Translator</string>
+    <string name="document_subtitle">Translate PDF, DOC and TXT files securely.</string>
+    <string name="document_choose">Choose a document</string>
+    <string name="document_formats">PDF, DOC, DOCX or TXT · Up to 25 MB</string>
+    <string name="document_browse">Browse files</string>
+    <string name="cd_document_icon">Document</string>
+
+    <!-- Dictionary -->
+    <string name="dictionary_title">Dictionary</string>
+    <string name="dictionary_search_hint">Search any word...</string>
+    <string name="dictionary_result_label">Search result</string>
+    <string name="dictionary_word_hello">hello</string>
+    <string name="dictionary_phonetic_hello">/həˈləʊ/ · /heˈloʊ/</string>
+    <string name="dictionary_tab_definitions">Definitions</string>
+    <string name="dictionary_tab_synonyms">Synonyms</string>
+    <string name="dictionary_tab_antonyms">Antonyms</string>
+    <string name="dictionary_recent_title">Recent searches</string>
+    <string name="dictionary_recent_hint">Tap to view definition</string>
+    <string name="cd_search_by_voice">Search by voice</string>
+    <string name="cd_play_word">Play pronunciation of the word</string>
+    <string name="cd_dictionary_illustration">Dictionary illustration</string>
+    <string name="cd_open_word">Open word</string>
+
+    <!-- Translating popup -->
+    <string name="translating_message">Translating......</string>
+    <string name="cd_translating_dots">Loading</string>
+
+    <!-- Camera -->
+    <string name="camera_hint">Center text inside the frame</string>
+    <string name="cd_scan_frame">Scan frame</string>
+    <string name="cd_pick_from_gallery">Choose from gallery</string>
+    <string name="cd_take_photo">Take photo</string>
+
+
+    <!-- Saved translations -->
+    <string name="saved_translation_title">Saved Translation</string>
+    <string name="saved_tab_all">All</string>
+    <string name="saved_tab_text">Text</string>
+    <string name="saved_tab_voice">Voice</string>
+    <string name="saved_tab_camera">Camera</string>
+    <string name="saved_time_just_now">Just now</string>
+
+    <!-- Choose language -->
+    <string name="choose_language_title">Choose Language</string>
+    <string name="language_search_hint">Search language</string>
+    <string name="offline_wifi_only">Download over Wi-Fi only</string>
+    <string name="multi_translate_n">Translate into %1$d languages</string>
+    <string name="cd_remove_language">Remove language</string>
+    <string name="cd_language_selected">Selected</string>
+
+    <!-- Mic permission dialog -->
+    <string name="mic_permission_title">Allow microphone access?</string>
+    <string name="mic_permission_message">App needs your microphone to hear and translate spoken words.</string>
+    <string name="mic_permission_allow">Allow Access</string>
+    <string name="mic_permission_deny">Cancel</string>
+
+    <!-- Multi translator -->
+    <string name="multi_translator_title">Multi Translator</string>
+    <string name="multi_clear">Clear</string>
+    <string name="multi_counter">41 / 2,000</string>
+    <string name="multi_translate_to">Translate to</string>
+    <string name="multi_translate_to_hint">Select one or more languages</string>
+    <string name="multi_select">Select</string>
+    <string name="multi_translate_button">Translate</string>
+    <string name="cd_clear_text">Clear text</string>
+
+    <!-- Offline languages -->
+    <string name="offline_languages_title">Offline Languages</string>
+    <string name="offline_downloaded">Downloaded</string>
+    <string name="offline_downloaded_count">2 languages</string>
+    <string name="offline_available">Available languages</string>
+    <string name="offline_ready">Ready to use offline</string>
+    <string name="cd_download_language">Download language</string>
+
+    <!-- To-do list -->
+    <string name="todo_title">To-do list</string>
+    <string name="todo_search_hint">Search tasks</string>
+    <string name="todo_new_task">New task</string>
+    <string name="todo_add_action">Add</string>
+    <string name="todo_add_hint">Add a language task...</string>
+    <string name="cd_todo_add">Add task</string>
+    <string name="cd_todo_delete">Delete task</string>
+    <string name="todo_tab_all">All tasks</string>
+    <string name="todo_tab_open">Open</string>
+    <string name="todo_tab_completed">Completed</string>
+
+    <!-- Notes -->
+    <string name="notes_title">Take Notes</string>
+    <string name="notes_search_hint">Search notes</string>
+    <string name="notes_all">All notes</string>
+    <string name="notes_count">3 notes</string>
+    <string name="cd_add_note">Add note</string>
+    <string name="note_one_title">Barcelona phrases</string>
+    <string name="note_one_body">Una mesa para dos, por favor.\nLa cuenta, por favor.</string>
+    <string name="note_one_time">Today, 10:42 AM</string>
+    <string name="note_two_title">French class</string>
+    <string name="note_two_body">Review greetings and irregular verbs before Thursday.</string>
+    <string name="note_two_time">Yesterday</string>
+    <string name="note_three_title">Words to remember</string>
+    <string name="note_three_body">serendipity · wanderlust · sobremesa</string>
+    <string name="note_three_time">May 24</string>
+    <string name="new_note_title">New note</string>
+    <string name="new_note_save">Save</string>
+    <string name="new_note_heading_hint">Heading</string>
+    <string name="new_note_body_hint">Write note</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_languages">Languages</string>
+    <string name="settings_languages_subtitle">English and Spanish</string>
+    <string name="settings_rate_us">Rate Us</string>
+    <string name="settings_rate_us_subtitle">Rate the app</string>
+    <string name="settings_share_app">Share app</string>
+    <string name="settings_share_app_subtitle">Share app with family and friends</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_privacy_subtitle">Translation history on device</string>
+
+    <!-- Share app dialog -->
+    <string name="share_dialog_title">Share With Friends</string>
+    <string name="share_dialog_message">Share this app with your friends and family.</string>
+
+    <!-- Translation tools sheet -->
+    <string name="tools_sheet_title">Translation tools</string>
+    <string name="tools_offline_languages">Offline languages</string>
+    <string name="tools_offline_languages_description">Download and translate anywhere</string>
+    <string name="tools_multi_translator">Multi translator</string>
+    <string name="tools_multi_translator_description">Translate into several languages</string>
+    <string name="tools_text_notes">Text notes</string>
+    <string name="tools_text_notes_description">Capture and organize ideas</string>
+    <string name="tools_todo_list">To-do list</string>
+    <string name="tools_todo_list_description">Plan language tasks</string>
+
+    <!-- Device actions -->
+    <string name="char_counter_format">%1$s / %2$s</string>
+    <string name="toast_copied">Copied</string>
+    <string name="toast_nothing_to_copy">Nothing to copy</string>
+    <string name="toast_nothing_to_share">Nothing to share</string>
+    <string name="toast_speech_not_ready">Voice for this language is not available on this phone</string>
+    <string name="conversation_translating">Translating…</string>
+    <string name="conversation_listening">Listening…</string>
+    <string name="cd_save_message">Save translation</string>
+    <string name="toast_mic_allowed">Microphone access allowed</string>
+    <string name="toast_mic_denied">Microphone access denied</string>
+    <string name="toast_store_unavailable">Could not open the store</string>
+    <string name="toast_link_unavailable">Could not open the link</string>
+    <string name="share_chooser_title">Share via</string>
+    <string name="share_app_message">Translate anything with AI Translator: %1$s</string>
+
+    <!-- Text translator: status messages -->
+    <string name="translation_downloading_model">Downloading language model… This may take a moment.</string>
+    <string name="translation_translating">Translating…</string>
+    <string name="translation_error_empty">Enter some text to translate.</string>
+    <string name="translation_error_no_internet">No internet connection. The language model must be downloaded once, please connect and try again.</string>
+    <string name="translation_error_failed">Translation failed. Please try again.</string>
+
+    <!-- Lists: empty states, messages -->
+    <string name="todo_empty">No tasks here yet. Tap + to add one.</string>
+    <string name="todo_enter_task">Enter a task first</string>
+    <string name="notes_empty">No notes yet. Tap + to write one.</string>
+    <string name="notes_empty_search">No notes match your search.</string>
+    <plurals name="notes_count_format">
+        <item quantity="one">%1$d note</item>
+        <item quantity="other">%1$d notes</item>
+    </plurals>
+    <string name="note_untitled">Untitled</string>
+    <string name="note_write_something">Write something first</string>
+    <string name="note_saved">Note saved</string>
+    <string name="saved_empty">Nothing saved yet. Tap the heart on a translation to save it.</string>
+    <string name="translation_saved">Saved to your translations</string>
+    <string name="translation_already_saved">Already saved</string>
+    <string name="translation_nothing_to_save">Translate something first</string>
+    <string name="delete_title">Delete this item?</string>
+    <string name="delete_task_title">Delete this task?</string>
+    <string name="delete_note_title">Delete this note?</string>
+    <string name="delete_translation_title">Delete this translation?</string>
+    <string name="delete_message">This cannot be undone.</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+
+    <string name="time_today_format">Today, %1$s</string>
+    <string name="time_yesterday">Yesterday</string>
+
+    <!-- Dictionary: live results -->
+    <string name="dictionary_not_found">No definition found for “%1$s”.</string>
+    <string name="dictionary_error_no_internet">No internet connection. Please connect and try again.</string>
+    <string name="dictionary_error_failed">Could not load the definition. Please try again.</string>
+    <string name="dictionary_enter_word">Type a word to look up.</string>
+    <string name="dictionary_no_synonyms">No synonyms found.</string>
+    <string name="dictionary_no_antonyms">No antonyms found.</string>
+
+    <!-- Voice input -->
+    <string name="voice_listening">Listening… speak now</string>
+    <string name="voice_no_match">Didn\'t catch that. Please try again.</string>
+    <string name="voice_network_error">Voice recognition needs an internet connection.</string>
+    <string name="voice_failed">Voice recognition failed. Please try again.</string>
+    <string name="voice_not_available">Voice recognition is not available on this device.</string>
+
+    <!-- Camera / gallery text reading -->
+    <string name="camera_permission_denied">Camera permission is needed to scan text.</string>
+    <string name="camera_reading_text">Reading text…</string>
+    <string name="camera_no_text">No text found. Try again with clearer text.</string>
+    <string name="camera_failed">Could not read the picture. Please try again.</string>
+    <string name="camera_start_failed">Could not start the camera.</string>
+
+    <!-- Offline languages -->
+    <plurals name="offline_languages_count">
+        <item quantity="one">%d language</item>
+        <item quantity="other">%d languages</item>
+    </plurals>
+    <string name="offline_downloading">Downloading…</string>
+    <string name="offline_download_size">About 30 MB</string>
+    <string name="offline_download_failed">Download failed. Check your internet and try again.</string>
+    <string name="offline_delete_title">Delete this offline language?</string>
+    <string name="cd_delete_language">Delete language</string>
+
+    <!-- Multi translator -->
+    <string name="multi_input_hint">Enter text</string>
+    <string name="multi_pick_none">Select at least one language to translate to.</string>
+    <string name="multi_translating">Translating…</string>
+    <string name="multi_failed">Could not translate</string>
+
+    <!-- Document translator -->
+    <string name="document_reading">Reading document…</string>
+    <string name="document_unsupported">This file type is not supported. Choose a PDF, DOCX or TXT file.</string>
+    <string name="document_empty">No text found in this document.</string>
+    <string name="document_too_big">The file is too large (max 25 MB).</string>
+    <string name="document_failed">Could not read this document.</string>
+
+    <!-- Splash and app language -->
+    <string name="splash_app_name">AI Translator</string>
+    <string name="splash_get_started">Get Started</string>
+    <string name="splash_ad_note">This action may contain ads</string>
+    <string name="language_done">Done</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_title_1">Translate with AI</string>
+    <string name="onboarding_desc_1">Translate text quickly and accurately across multiple languages.</string>
+    <string name="onboarding_title_2">Your Phrasebook</string>
+    <string name="onboarding_desc_2">Save useful phrases and access them whenever you need.</string>
+    <string name="onboarding_title_3">Chat with AI</string>
+    <string name="onboarding_desc_3">Ask questions, get instant answers, and explore new ideas.</string>
+    <string name="onboarding_title_4">Smart Text Notes</string>
+    <string name="onboarding_desc_4">Create, organize, and edit your notes in one simple place.</string>
+    <plurals name="onboarding_phrases_count">
+        <item quantity="one">%d phrase</item>
+        <item quantity="other">%d phrases</item>
+    </plurals>
+
+    <!-- Rate us popup -->
+    <string name="rate_dialog_title">Thanks!</string>
+    <string name="rate_dialog_message">We will work harder to make you more satisfied.</string>
+    <string name="toast_rate_thanks">Thanks for your feedback</string>
+</resources>

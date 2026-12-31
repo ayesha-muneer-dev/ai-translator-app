@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Miniature of the Home feature cards, shown on the first onboarding page. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="304dp"
+    android:layout_height="wrap_content"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:orientation="vertical">
+
+            <!-- AI chat bot banner -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/home_section_margin_bottom"
+                android:background="@drawable/bg_ai_chat_card"
+                android:clipToOutline="true"
+                android:elevation="@dimen/feature_card_elevation"
+                android:minHeight="@dimen/ai_chat_min_height"
+                android:outlineAmbientShadowColor="@color/transparent"
+                android:outlineSpotShadowColor="@color/feature_card_shadow">
+
+                <ImageView
+                    android:layout_width="@dimen/ai_chat_robot_size"
+                    android:layout_height="@dimen/ai_chat_robot_size"
+                    android:layout_marginStart="@dimen/ai_chat_robot_margin_start"
+                    android:layout_marginTop="@dimen/ai_chat_robot_margin_top"
+                    android:layout_marginBottom="@dimen/ai_chat_robot_margin_bottom"
+                    android:contentDescription="@string/cd_robot"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/img_ai_robot" />
+
+                <ImageView
+                    android:layout_width="@dimen/ai_chat_sparkle_size"
+                    android:layout_height="@dimen/ai_chat_sparkle_size"
+                    android:layout_gravity="top|start"
+                    android:layout_marginStart="@dimen/ai_chat_sparkle_robot_margin_start"
+                    android:layout_marginTop="@dimen/ai_chat_sparkle_top_margin"
+                    android:alpha="0.64"
+                    android:importantForAccessibility="no"
+                    android:rotation="13.78"
+                    android:src="@drawable/ic_book_badge" />
+
+                <ImageView
+                    android:layout_width="@dimen/ai_chat_sparkle_size"
+                    android:layout_height="@dimen/ai_chat_sparkle_size"
+                    android:layout_gravity="top|end"
+                    android:layout_marginTop="@dimen/ai_chat_sparkle_top_margin"
+                    android:layout_marginEnd="@dimen/ai_chat_sparkle_top_end_margin"
+                    android:alpha="0.64"
+                    android:importantForAccessibility="no"
+                    android:rotation="13.78"
+                    android:src="@drawable/ic_book_badge" />
+
+                <ImageView
+                    android:layout_width="@dimen/ai_chat_sparkle_size"
+                    android:layout_height="@dimen/ai_chat_sparkle_size"
+                    android:layout_gravity="bottom|end"
+                    android:layout_marginEnd="@dimen/ai_chat_sparkle_bottom_end_margin"
+                    android:layout_marginBottom="@dimen/ai_chat_sparkle_bottom_margin"
+                    android:alpha="0.64"
+                    android:importantForAccessibility="no"
+                    android:rotation="13.78"
+                    android:src="@drawable/ic_book_badge" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="@dimen/ai_chat_text_margin_start"
+                    android:layout_marginEnd="@dimen/ai_chat_text_margin_end"
+                    android:orientation="vertical"
+                    android:paddingVertical="@dimen/home_section_margin_bottom">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/feature_ai_chat_bot"
+                        android:textAppearance="@style/TextAppearance.App.AiChatTitle" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/ai_chat_description_margin_top"
+                        android:text="@string/feature_ai_chat_bot_description"
+                        android:textAppearance="@style/TextAppearance.App.FeatureDescription.Light" />
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="@dimen/feature_arrow_circle_size"
+                    android:layout_height="@dimen/feature_arrow_circle_size"
+                    android:layout_gravity="end|center_vertical"
+                    android:layout_marginEnd="@dimen/ai_chat_arrow_margin_end"
+                    android:contentDescription="@string/cd_open_feature"
+                    android:padding="@dimen/feature_arrow_padding"
+                    android:src="@drawable/ic_arrow_right" />
+            </FrameLayout>
+
+            <!-- Feature grid: row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/home_section_margin_bottom"
+                android:baselineAligned="false"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:orientation="horizontal">
+
+                <!-- Talking translator -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_feature_talking"
+                    android:elevation="@dimen/feature_card_elevation"
+                    android:gravity="center_vertical"
+                    android:minHeight="@dimen/feature_card_min_height"
+                    android:orientation="vertical"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/feature_card_shadow"
+                    android:padding="@dimen/feature_card_padding">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/feature_card_top_row_height">
+
+                        <ImageView
+                            android:layout_width="@dimen/feature_icon_tile_size"
+                            android:layout_height="@dimen/feature_icon_tile_size"
+                            android:background="@drawable/bg_feature_icon_tile"
+                            android:elevation="@dimen/feature_icon_tile_elevation"
+                            android:importantForAccessibility="no"
+                            android:outlineAmbientShadowColor="@color/transparent"
+                            android:outlineSpotShadowColor="@color/feature_card_icon_tile_shadow"
+                            android:padding="@dimen/feature_icon_tile_padding"
+                            android:src="@drawable/ic_microphone"
+                            android:tint="@color/icon_talking_mic" />
+
+                        <ImageView
+                            android:layout_width="@dimen/feature_arrow_circle_size"
+                            android:layout_height="@dimen/feature_arrow_circle_size"
+                            android:layout_gravity="top|end"
+                            android:background="@drawable/bg_feature_arrow_circle"
+                            android:importantForAccessibility="no"
+                            android:padding="@dimen/feature_arrow_padding"
+                            android:src="@drawable/ic_arrow_right"
+                            android:tint="@color/feature_card_arrow" />
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/feature_card_text_margin_top"
+                        android:text="@string/feature_talking_translator"
+                        android:textAppearance="@style/TextAppearance.App.FeatureTitle" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/feature_talking_translator_description"
+                        android:textAppearance="@style/TextAppearance.App.FeatureDescription" />
+                </LinearLayout>
+
+                <!-- Camera -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="@dimen/feature_card_gap"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_feature_camera"
+                    android:elevation="@dimen/feature_card_elevation"
+                    android:gravity="center_vertical"
+                    android:minHeight="@dimen/feature_card_min_height"
+                    android:orientation="vertical"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/feature_card_shadow"
+                    android:padding="@dimen/feature_card_padding">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/feature_card_top_row_height">
+
+                        <ImageView
+                            android:layout_width="@dimen/feature_icon_tile_size"
+                            android:layout_height="@dimen/feature_icon_tile_size"
+                            android:background="@drawable/bg_feature_icon_tile"
+                            android:elevation="@dimen/feature_icon_tile_elevation"
+                            android:importantForAccessibility="no"
+                            android:outlineAmbientShadowColor="@color/transparent"
+                            android:outlineSpotShadowColor="@color/feature_card_icon_tile_shadow"
+                            android:padding="@dimen/feature_icon_tile_padding"
+                            android:src="@drawable/ic_camera"
+                            android:tint="@color/icon_camera_card" />
+
+                        <ImageView
+                            android:layout_width="@dimen/feature_arrow_circle_size"
+                            android:layout_height="@dimen/feature_arrow_circle_size"
+                            android:layout_gravity="top|end"
+                            android:background="@drawable/bg_feature_arrow_circle"
+                            android:importantForAccessibility="no"
+                            android:padding="@dimen/feature_arrow_padding"
+                            android:src="@drawable/ic_arrow_right"
+                            android:tint="@color/feature_card_arrow" />
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/feature_card_text_margin_top"
+                        android:text="@string/feature_camera"
+                        android:textAppearance="@style/TextAppearance.App.FeatureTitle" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/feature_camera_description"
+                        android:textAppearance="@style/TextAppearance.App.FeatureDescription" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Feature grid: row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/feature_card_row_gap"
+                android:baselineAligned="false"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:orientation="horizontal">
+
+                <!-- Dictionary -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_feature_dictionary"
+                    android:elevation="@dimen/feature_card_elevation"
+                    android:gravity="center_vertical"
+                    android:minHeight="@dimen/feature_card_min_height"
+                    android:orientation="vertical"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/feature_card_shadow"
+                    android:padding="@dimen/feature_card_padding">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/feature_card_top_row_height">
+
+                        <ImageView
+                            android:layout_width="@dimen/feature_icon_tile_size"
+                            android:layout_height="@dimen/feature_icon_tile_size"
+                            android:background="@drawable/bg_feature_icon_tile"
+                            android:elevation="@dimen/feature_icon_tile_elevation"
+                            android:importantForAccessibility="no"
+                            android:outlineAmbientShadowColor="@color/transparent"
+                            android:outlineSpotShadowColor="@color/feature_card_icon_tile_shadow"
+                            android:padding="@dimen/feature_icon_tile_padding"
+                            android:src="@drawable/ic_dictionary" />
+
+                        <ImageView
+                            android:layout_width="@dimen/feature_arrow_circle_size"
+                            android:layout_height="@dimen/feature_arrow_circle_size"
+                            android:layout_gravity="top|end"
+                            android:background="@drawable/bg_feature_arrow_circle"
+                            android:importantForAccessibility="no"
+                            android:padding="@dimen/feature_arrow_padding"
+                            android:src="@drawable/ic_arrow_right"
+                            android:tint="@color/feature_card_arrow" />
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/feature_card_text_margin_top"
+                        android:text="@string/feature_dictionary"
+                        android:textAppearance="@style/TextAppearance.App.FeatureTitle" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/feature_dictionary_description"
+                        android:textAppearance="@style/TextAppearance.App.FeatureDescription" />
+                </LinearLayout>
+
+                <!-- Document translator -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="@dimen/feature_card_gap"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_feature_document"
+                    android:elevation="@dimen/feature_card_elevation"
+                    android:gravity="center_vertical"
+                    android:minHeight="@dimen/feature_card_min_height"
+                    android:orientation="vertical"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/feature_card_shadow"
+                    android:padding="@dimen/feature_card_padding">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/feature_card_top_row_height">
+
+                        <ImageView
+                            android:layout_width="@dimen/feature_icon_tile_size"
+                            android:layout_height="@dimen/feature_icon_tile_size"
+                            android:background="@drawable/bg_feature_icon_tile"
+                            android:elevation="@dimen/feature_icon_tile_elevation"
+                            android:importantForAccessibility="no"
+                            android:outlineAmbientShadowColor="@color/transparent"
+                            android:outlineSpotShadowColor="@color/feature_card_icon_tile_shadow"
+                            android:padding="@dimen/feature_icon_tile_padding"
+                            android:src="@drawable/ic_document" />
+
+                        <ImageView
+                            android:layout_width="@dimen/feature_arrow_circle_size"
+                            android:layout_height="@dimen/feature_arrow_circle_size"
+                            android:layout_gravity="top|end"
+                            android:background="@drawable/bg_feature_arrow_circle"
+                            android:importantForAccessibility="no"
+                            android:padding="@dimen/feature_arrow_padding"
+                            android:src="@drawable/ic_arrow_right"
+                            android:tint="@color/feature_card_arrow" />
+                    </FrameLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/feature_card_text_margin_top"
+                        android:text="@string/feature_document_translator"
+                        android:textAppearance="@style/TextAppearance.App.FeatureTitle" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/feature_document_translator_description"
+                        android:textAppearance="@style/TextAppearance.App.FeatureDescription" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Phrases -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/home_section_margin_bottom"
+                android:background="@drawable/bg_feature_phrases"
+                android:elevation="@dimen/feature_card_elevation"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/phrases_min_height"
+                android:orientation="horizontal"
+                android:outlineAmbientShadowColor="@color/transparent"
+                android:outlineSpotShadowColor="@color/feature_card_shadow"
+                android:paddingHorizontal="@dimen/phrases_padding_horizontal"
+                android:paddingVertical="@dimen/home_section_margin_bottom">
+
+                <ImageView
+                    android:layout_width="@dimen/feature_icon_tile_size"
+                    android:layout_height="@dimen/feature_icon_tile_size"
+                    android:background="@drawable/bg_feature_icon_tile"
+                    android:elevation="@dimen/feature_icon_tile_elevation"
+                    android:importantForAccessibility="no"
+                    android:outlineAmbientShadowColor="@color/transparent"
+                    android:outlineSpotShadowColor="@color/feature_card_icon_tile_shadow"
+                    android:padding="@dimen/feature_icon_tile_padding"
+                    android:src="@drawable/ic_phrase" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/phrases_text_margin_start"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/feature_phrases"
+                        android:textAppearance="@style/TextAppearance.App.FeatureTitle.Light" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/feature_phrases_description"
+                        android:textAppearance="@style/TextAppearance.App.FeatureDescription.Light" />
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="@dimen/feature_arrow_circle_size"
+                    android:layout_height="@dimen/feature_arrow_circle_size"
+                    android:contentDescription="@string/cd_open_feature"
+                    android:padding="@dimen/feature_arrow_padding"
+                    android:src="@drawable/ic_arrow_right" />
+            </LinearLayout>
+
+</LinearLayout>

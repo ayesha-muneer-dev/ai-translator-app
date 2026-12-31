@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    tools:context=".main_feature.presentation.section_screens.TodoListFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/phrasebook_padding_horizontal"
+        android:paddingTop="@dimen/screen_padding_top"
+        android:paddingEnd="@dimen/phrasebook_padding_horizontal"
+        android:paddingBottom="@dimen/screen_padding_bottom">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="@dimen/back_button_size"
+                android:layout_height="@dimen/back_button_size"
+                android:background="@drawable/bg_back_button"
+                android:contentDescription="@string/cd_go_back"
+                android:elevation="@dimen/back_button_elevation"
+                android:outlineAmbientShadowColor="@color/transparent"
+                android:outlineSpotShadowColor="@color/back_button_shadow"
+                android:scaleType="center"
+                android:src="@drawable/ic_arrow_left" />
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/phrasebook_title_margin_start"
+                android:layout_weight="1"
+                android:text="@string/todo_title"
+                android:textAppearance="@style/TextAppearance.App.Title" />
+
+            <ImageButton
+                android:id="@+id/btnAddHeader"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_todo_add_button"
+                android:contentDescription="@string/cd_todo_add"
+                android:scaleType="center"
+                android:src="@drawable/ic_todo_plus" />
+        </LinearLayout>
+
+        <!-- Search tasks -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/todo_add_height"
+            android:layout_marginHorizontal="@dimen/todo_content_margin_horizontal"
+            android:layout_marginTop="@dimen/multi_card_margin_top"
+            android:background="@drawable/bg_todo_add_card"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/todo_add_padding_start"
+            android:paddingEnd="@dimen/todo_add_padding_end">
+
+            <ImageView
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginEnd="10dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_search"
+                android:tint="@color/icon_search" />
+
+            <EditText
+                android:id="@+id/etSearch"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@color/transparent"
+                android:hint="@string/todo_search_hint"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:maxLines="1"
+                android:padding="0dp"
+                android:textAppearance="@style/TextAppearance.App.MultiInput"
+                android:textColorHint="@color/todo_add_hint" />
+
+        </LinearLayout>
+
+        <!-- Tabs -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/todo_content_margin_horizontal"
+            android:layout_marginTop="@dimen/todo_tabs_margin_top"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/todo_tabs_margin_horizontal"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+            <TextView
+                android:id="@+id/tabAll"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/todo_tab_height"
+                android:layout_weight="1"
+                android:background="@drawable/bg_todo_tab_active"
+                android:clickable="true"
+                android:elevation="@dimen/todo_tab_elevation"
+                android:focusable="true"
+                android:gravity="center"
+                android:outlineAmbientShadowColor="@color/transparent"
+                android:outlineSpotShadowColor="@color/primary"
+                android:text="@string/todo_tab_all"
+                android:textAppearance="@style/TextAppearance.App.TodoTab.Active" />
+
+            <TextView
+                android:id="@+id/tabOpen"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/todo_tab_height"
+                android:layout_weight="1"
+                android:background="@drawable/bg_todo_tab"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="@string/todo_tab_open"
+                android:textAppearance="@style/TextAppearance.App.TodoTab" />
+
+            <TextView
+                android:id="@+id/tabCompleted"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/todo_tab_height"
+                android:layout_weight="1"
+                android:background="@drawable/bg_todo_tab"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="@string/todo_tab_completed"
+                android:textAppearance="@style/TextAppearance.App.TodoTab" />
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvTasks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/todo_list_margin_top"
+            android:nestedScrollingEnabled="false"
+            android:overScrollMode="never"
+            tools:itemCount="3"
+            tools:listitem="@layout/item_todo" />
+
+        <TextView
+            android:id="@+id/tvEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/empty_state_margin_top"
+            android:gravity="center"
+            android:text="@string/todo_empty"
+            android:textAppearance="@style/TextAppearance.App.Counter"
+            android:visibility="gone" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

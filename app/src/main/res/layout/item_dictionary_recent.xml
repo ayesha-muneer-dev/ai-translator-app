@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rowRecent"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:contentDescription="@string/cd_open_word"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="@dimen/dictionary_recent_row_padding">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvRecentWord"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.App.DictionaryRecentWord" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/dictionary_recent_hint"
+            android:textAppearance="@style/TextAppearance.App.DictionaryRecentHint" />
+    </LinearLayout>
+
+    <ImageView
+        android:layout_width="@dimen/dictionary_recent_chevron_size"
+        android:layout_height="@dimen/dictionary_recent_chevron_size"
+        android:layout_marginStart="@dimen/dictionary_recent_row_gap"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_forword"
+        android:tint="@color/dictionary_word" />
+</LinearLayout>

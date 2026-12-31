@@ -1,0 +1,53 @@
+package com.aitranslatorpro.main_feature.presentation.section_screens
+
+import android.os.Bundle
+import com.aitranslatorpro.utilis.navigateBack
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.updatePadding
+import androidx.fragment.app.Fragment
+import com.aitranslatorpro.databinding.FragmentChatbotBinding
+
+/**
+ * Empty chat screen for an AI chat bot: robot illustration and message bar.
+ * UI only: no message handling or sending yet.
+ */
+class ChatBotFragment : Fragment() {
+
+    private var _binding: FragmentChatbotBinding? = null
+    private val binding get() = _binding!!
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View {
+        _binding = FragmentChatbotBinding.inflate(inflater, container, false)
+        return binding.root
+    }
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        setupNavigation()
+        // Keep the background edge-to-edge and pad the content clear of the system bars.
+        ViewCompat.setOnApplyWindowInsetsListener(binding.root) { v, insets ->
+            val bars = insets.getInsets(
+                WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout() or WindowInsetsCompat.Type.ime()
+            )
+            v.updatePadding(bars.left, bars.top, bars.right, bars.bottom)
+            insets
+        }
+    }
+
+    private fun setupNavigation() {
+        binding.btnBack.setOnClickListener { navigateBack() }
+    }
+
+    override fun onDestroyView() {
+        super.onDestroyView()
+        _binding = null
+    }
+}

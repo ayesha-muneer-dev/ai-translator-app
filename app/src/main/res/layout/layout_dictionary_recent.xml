@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dictionary_recent_title_margin_top"
+        android:text="@string/dictionary_recent_title"
+        android:textAppearance="@style/TextAppearance.App.DictionaryRecentTitle" />
+
+    <LinearLayout
+        android:id="@+id/recentList"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dictionary_recent_card_margin_top"
+        android:background="@drawable/bg_dictionary_recent"
+        android:clipToOutline="true"
+        android:divider="@drawable/divider_dictionary_recent"
+        android:elevation="@dimen/dictionary_recent_elevation"
+        android:orientation="vertical"
+        android:outlineAmbientShadowColor="@color/transparent"
+        android:outlineSpotShadowColor="@color/dictionary_recent_shadow"
+        android:showDividers="middle" />
+</LinearLayout>

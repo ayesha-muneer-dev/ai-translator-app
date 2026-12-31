@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/multi_chip_height"
+    android:layout_marginEnd="@dimen/multi_chip_gap"
+    android:background="@drawable/bg_multi_chip"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:paddingHorizontal="@dimen/multi_chip_padding_horizontal">
+
+    <FrameLayout
+        android:layout_width="@dimen/multi_chip_flag_tile"
+        android:layout_height="@dimen/multi_chip_flag_tile"
+        android:background="@drawable/bg_flag_tile">
+
+        <ImageView
+            android:id="@+id/ivFlag"
+            android:layout_width="@dimen/multi_chip_flag_size"
+            android:layout_height="@dimen/multi_chip_flag_size"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/multi_chip_flag_gap"
+        android:textAppearance="@style/TextAppearance.App.MultiChip" />
+
+    <ImageView
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:layout_marginStart="6dp"
+        android:contentDescription="@string/cd_remove_language"
+        android:src="@android:drawable/ic_menu_close_clear_cancel"
+        android:tint="@color/multi_chip_text" />
+</LinearLayout>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/multi_result_gap"
+    android:background="@drawable/bg_multi_card"
+    android:elevation="@dimen/multi_card_elevation"
+    android:orientation="vertical"
+    android:outlineAmbientShadowColor="@color/transparent"
+    android:outlineSpotShadowColor="@color/multi_card_shadow"
+    android:padding="@dimen/multi_result_padding">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/multi_result_row_height"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <FrameLayout
+            android:layout_width="@dimen/multi_chip_flag_tile"
+            android:layout_height="@dimen/multi_chip_flag_tile"
+            android:background="@drawable/bg_flag_tile">
+
+            <ImageView
+                android:id="@+id/ivFlag"
+                android:layout_width="@dimen/multi_chip_flag_size"
+                android:layout_height="@dimen/multi_chip_flag_size"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/multi_result_flag_gap"
+            android:layout_weight="1"
+            android:textAppearance="@style/TextAppearance.App.MultiResultName" />
+
+        <ImageButton
+            android:id="@+id/btnCopy"
+            android:layout_width="@dimen/multi_result_action_size"
+            android:layout_height="@dimen/multi_result_action_size"
+            android:background="@drawable/bg_multi_result_action"
+            android:contentDescription="@string/cd_copy_translation"
+            android:padding="@dimen/multi_result_action_padding"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_copy"
+            android:tint="@color/primary" />
+
+        <ImageButton
+            android:id="@+id/btnListen"
+            android:layout_width="@dimen/multi_result_action_size"
+            android:layout_height="@dimen/multi_result_action_size"
+            android:layout_marginStart="@dimen/multi_result_action_gap"
+            android:layout_marginEnd="@dimen/multi_result_actions_margin_end"
+            android:background="@drawable/bg_multi_result_action"
+            android:contentDescription="@string/cd_play_pronunciation"
+            android:padding="@dimen/multi_result_action_padding"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_listen"
+            android:tint="@color/primary" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/multi_result_text_margin_start"
+        android:layout_marginTop="@dimen/multi_result_text_margin_top"
+        android:textAppearance="@style/TextAppearance.App.MultiResultText" />
+</LinearLayout>

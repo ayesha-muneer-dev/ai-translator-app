@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="340dp"
+    android:clipChildren="false">
+
+    <FrameLayout
+        android:layout_width="108dp"
+        android:layout_height="75dp"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="3dp"
+        android:background="@drawable/bg_onb_bot_chat_assistant"
+        android:elevation="4dp"
+        android:outlineAmbientShadowColor="@color/transparent"
+        android:outlineSpotShadowColor="@color/feature_card_shadow">
+
+        <ImageView
+            android:layout_width="108dp"
+            android:layout_height="56dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="-6dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitEnd"
+            android:src="@drawable/img_bot_chat_assistant" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/manrope_bold"
+            android:text="@string/bot_chat_assistant"
+            android:textColor="@color/text_primary"
+            android:textSize="9sp" />
+
+        <ImageView
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="8dp"
+            android:background="@drawable/bg_feature_arrow_circle"
+            android:importantForAccessibility="no"
+            android:padding="3dp"
+            android:src="@drawable/ic_arrow_right" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="125dp"
+        android:layout_height="87dp"
+        android:layout_marginStart="184dp"
+        android:layout_marginTop="34dp"
+        android:background="@drawable/bg_onb_bot_grammar_coach"
+        android:elevation="4dp"
+        android:outlineAmbientShadowColor="@color/transparent"
+        android:outlineSpotShadowColor="@color/feature_card_shadow">
+
+        <ImageView
+            android:layout_width="125dp"
+            android:layout_height="65dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="-6dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitEnd"
+            android:src="@drawable/img_bot_grammar_coach" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/manrope_bold"
+            android:text="@string/bot_grammar_coach"
+            android:textColor="@color/text_primary"
+            android:textSize="9sp" />
+
+        <ImageView
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="8dp"
+            android:background="@drawable/bg_feature_arrow_circle"
+            android:importantForAccessibility="no"
+            android:padding="3dp"
+            android:src="@drawable/ic_arrow_right" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="109dp"
+        android:layout_height="75dp"
+        android:layout_marginStart="61dp"
+        android:layout_marginTop="103dp"
+        android:background="@drawable/bg_onb_bot_sports_guide"
+        android:elevation="4dp"
+        android:outlineAmbientShadowColor="@color/transparent"
+        android:outlineSpotShadowColor="@color/feature_card_shadow">
+
+        <ImageView
+            android:layout_width="109dp"
+            android:layout_height="56dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="-6dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitEnd"
+            android:src="@drawable/img_bot_sports_guide" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/manrope_bold"
+            android:text="@string/bot_sports_guide"
+            android:textColor="@color/text_primary"
+            android:textSize="9sp" />
+
+        <ImageView
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="8dp"
+            android:background="@drawable/bg_feature_arrow_circle"
+            android:importantForAccessibility="no"
+            android:padding="3dp"
+            android:src="@drawable/ic_arrow_right" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="106dp"
+        android:layout_height="75dp"
+        android:layout_marginStart="187dp"
+        android:layout_marginTop="163dp"
+        android:background="@drawable/bg_onb_bot_study_helper"
+        android:elevation="4dp"
+        android:outlineAmbientShadowColor="@color/transparent"
+        android:outlineSpotShadowColor="@color/feature_card_shadow">
+
+        <ImageView
+            android:layout_width="106dp"
+            android:layout_height="56dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="-6dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitEnd"
+            android:src="@drawable/img_bot_study_helper" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/manrope_bold"
+            android:text="@string/bot_study_helper"
+            android:textColor="@color/text_primary"
+            android:textSize="9sp" />
+
+        <ImageView
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="8dp"
+            android:background="@drawable/bg_feature_arrow_circle"
+            android:importantForAccessibility="no"
+            android:padding="3dp"
+            android:src="@drawable/ic_arrow_right" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="109dp"
+        android:layout_height="75dp"
+        android:layout_marginStart="67dp"
+        android:layout_marginTop="242dp"
+        android:background="@drawable/bg_onb_bot_travel_guide"
+        android:elevation="4dp"
+        android:outlineAmbientShadowColor="@color/transparent"
+        android:outlineSpotShadowColor="@color/feature_card_shadow">
+
+        <ImageView
+            android:layout_width="109dp"
+            android:layout_height="56dp"
+            android:layout_gravity="bottom|end"
+            android:layout_marginEnd="-6dp"
+            android:importantForAccessibility="no"
+            android:scaleType="fitEnd"
+            android:src="@drawable/img_travel_guide" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/manrope_bold"
+            android:text="@string/bot_travel_guide"
+            android:textColor="@color/text_primary"
+            android:textSize="9sp" />
+
+        <ImageView
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:layout_gravity="top|end"
+            android:layout_margin="8dp"
+            android:background="@drawable/bg_feature_arrow_circle"
+            android:importantForAccessibility="no"
+            android:padding="3dp"
+            android:src="@drawable/ic_arrow_right" />
+    </FrameLayout>
+
+</FrameLayout>

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_tools_sheet"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/tools_sheet_padding_top"
+    android:paddingBottom="@dimen/tools_sheet_padding_bottom"
+    tools:context=".core.component.TranslationToolsSheet">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/tools_sheet_title_margin_start"
+        android:text="@string/tools_sheet_title"
+        android:textAppearance="@style/TextAppearance.App.SectionTitle" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/tools_card_height"
+        android:layout_marginHorizontal="@dimen/tools_sheet_cards_margin_horizontal"
+        android:layout_marginTop="@dimen/tools_sheet_cards_margin_top"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/cardOfflineLanguages"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_tools_card"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/tools_card_padding">
+
+            <FrameLayout
+                android:layout_width="@dimen/tools_tile_size"
+                android:layout_height="@dimen/tools_tile_size"
+                android:background="@drawable/bg_tools_tile_offline">
+
+                <ImageView
+                    android:layout_width="@dimen/tools_icon_size"
+                    android:layout_height="@dimen/tools_icon_size"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_tool_offline" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/tools_text_margin_start"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tools_offline_languages"
+                    android:textAppearance="@style/TextAppearance.App.ToolsTitle" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tools_offline_languages_description"
+                    android:textAppearance="@style/TextAppearance.App.ToolsDescription" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <Space android:layout_width="@dimen/tools_card_gap" android:layout_height="match_parent" />
+
+        <LinearLayout
+            android:id="@+id/cardMultiTranslator"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_tools_card"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/tools_card_padding">
+
+            <FrameLayout
+                android:layout_width="@dimen/tools_tile_size"
+                android:layout_height="@dimen/tools_tile_size"
+                android:background="@drawable/bg_tools_tile_multi">
+
+                <ImageView
+                    android:layout_width="@dimen/tools_icon_size"
+                    android:layout_height="@dimen/tools_icon_size"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_tool_multi" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/tools_text_margin_start"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tools_multi_translator"
+                    android:textAppearance="@style/TextAppearance.App.ToolsTitle" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tools_multi_translator_description"
+                    android:textAppearance="@style/TextAppearance.App.ToolsDescription" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/tools_card_height"
+        android:layout_marginHorizontal="@dimen/tools_sheet_cards_margin_horizontal"
+        android:layout_marginTop="@dimen/tools_card_gap"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/cardTextNotes"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_tools_card"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/tools_card_padding">
+
+            <FrameLayout
+                android:layout_width="@dimen/tools_tile_size"
+                android:layout_height="@dimen/tools_tile_size"
+                android:background="@drawable/bg_tools_tile_notes">
+
+                <ImageView
+                    android:layout_width="@dimen/tools_icon_size"
+                    android:layout_height="@dimen/tools_icon_size"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_tool_notes" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/tools_text_margin_start"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tools_text_notes"
+                    android:textAppearance="@style/TextAppearance.App.ToolsTitle" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tools_text_notes_description"
+                    android:textAppearance="@style/TextAppearance.App.ToolsDescription" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <Space android:layout_width="@dimen/tools_card_gap" android:layout_height="match_parent" />
+
+        <LinearLayout
+            android:id="@+id/cardTodoList"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_tools_card"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/tools_card_padding">
+
+            <FrameLayout
+                android:layout_width="@dimen/tools_tile_size"
+                android:layout_height="@dimen/tools_tile_size"
+                android:background="@drawable/bg_tools_tile_todo">
+
+                <ImageView
+                    android:layout_width="@dimen/tools_icon_size"
+                    android:layout_height="@dimen/tools_icon_size"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_tool_todo" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/tools_text_margin_start"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tools_todo_list"
+                    android:textAppearance="@style/TextAppearance.App.ToolsTitle" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/tools_todo_list_description"
+                    android:textAppearance="@style/TextAppearance.App.ToolsDescription" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

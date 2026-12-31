@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_mic_dialog"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/mic_dialog_padding_horizontal"
+    android:paddingVertical="@dimen/mic_dialog_padding_vertical"
+    tools:context=".core.component.ConfirmDeleteDialog">
+
+    <ImageView
+        android:layout_width="@dimen/delete_dialog_icon_size"
+        android:layout_height="@dimen/delete_dialog_icon_size"
+        android:layout_marginBottom="@dimen/delete_dialog_icon_margin_bottom"
+        android:background="@drawable/bg_delete_dialog_icon"
+        android:importantForAccessibility="no"
+        android:scaleType="center"
+        android:src="@drawable/ic_delete_dialog_trash" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/delete_title"
+        android:textAppearance="@style/TextAppearance.App.MicDialogTitle" />
+
+    <TextView
+        android:id="@+id/tvMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/mic_dialog_message_margin_top"
+        android:gravity="center"
+        android:text="@string/delete_message"
+        android:textAppearance="@style/TextAppearance.App.MicDialogMessage" />
+
+    <TextView
+        android:id="@+id/btnConfirm"
+        android:layout_width="@dimen/mic_dialog_button_width"
+        android:layout_height="@dimen/mic_dialog_button_height"
+        android:layout_marginTop="@dimen/mic_dialog_buttons_margin_top"
+        android:background="@drawable/bg_delete_dialog_confirm"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:text="@string/action_delete"
+        android:textAppearance="@style/TextAppearance.App.MicDialogButton"
+        android:textColor="@color/mic_dialog_allow_text" />
+
+    <TextView
+        android:id="@+id/btnCancel"
+        android:layout_width="@dimen/mic_dialog_button_width"
+        android:layout_height="@dimen/mic_dialog_button_height"
+        android:layout_marginTop="@dimen/mic_dialog_button_gap"
+        android:background="@drawable/bg_mic_dialog_deny"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:text="@string/action_cancel"
+        android:textAppearance="@style/TextAppearance.App.MicDialogButton"
+        android:textColor="@color/mic_dialog_deny_text" />
+</LinearLayout>

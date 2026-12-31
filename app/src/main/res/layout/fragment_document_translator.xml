@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    tools:context=".main_feature.presentation.section_screens.DocumentTranslatorFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/phrasebook_padding_horizontal"
+        android:paddingTop="@dimen/screen_padding_top"
+        android:paddingEnd="@dimen/phrasebook_padding_horizontal"
+        android:paddingBottom="@dimen/screen_padding_bottom">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="@dimen/back_button_size"
+                android:layout_height="@dimen/back_button_size"
+                android:background="@drawable/bg_back_button"
+                android:contentDescription="@string/cd_go_back"
+                android:elevation="@dimen/back_button_elevation"
+                android:outlineAmbientShadowColor="@color/transparent"
+                android:outlineSpotShadowColor="@color/back_button_shadow"
+                android:scaleType="center"
+                android:src="@drawable/ic_arrow_left" />
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/phrasebook_title_margin_start"
+                android:layout_weight="1"
+                android:text="@string/document_title"
+                android:textAppearance="@style/TextAppearance.App.Title" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/document_subtitle_margin_top"
+            android:text="@string/document_subtitle"
+            android:textAppearance="@style/TextAppearance.App.DocumentSubtitle" />
+
+        <!-- Upload card -->
+        <LinearLayout
+            android:id="@+id/cardUpload"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/document_upload_margin_top"
+            android:background="@drawable/bg_document_upload"
+            android:gravity="center_horizontal"
+            android:minHeight="@dimen/document_upload_min_height"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/document_upload_padding_horizontal"
+            android:paddingVertical="@dimen/document_upload_padding_vertical">
+
+            <ImageView
+                android:layout_width="@dimen/document_icon_tile_size"
+                android:layout_height="@dimen/document_icon_tile_size"
+                android:background="@drawable/bg_document_icon_tile"
+                android:contentDescription="@string/cd_document_icon"
+                android:padding="@dimen/document_icon_padding"
+                android:src="@drawable/ic_document"
+                android:tint="@color/primary" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/document_choose_margin_top"
+                android:text="@string/document_choose"
+                android:textAppearance="@style/TextAppearance.App.DocumentChoose" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/document_formats_margin_top"
+                android:gravity="center"
+                android:text="@string/document_formats"
+                android:textAppearance="@style/TextAppearance.App.DocumentFormats" />
+
+            <TextView
+                android:id="@+id/btnBrowse"
+                android:layout_width="@dimen/document_browse_width"
+                android:layout_height="@dimen/document_browse_height"
+                android:layout_marginTop="@dimen/document_browse_margin_top"
+                android:background="@drawable/bg_document_browse"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:text="@string/document_browse"
+                android:textAppearance="@style/TextAppearance.App.DocumentBrowse" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
