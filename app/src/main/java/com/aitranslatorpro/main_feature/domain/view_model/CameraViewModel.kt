@@ -3,6 +3,7 @@ package com.aitranslatorpro.main_feature.domain.view_model
 import android.graphics.Bitmap
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.aitranslatorpro.core.analytics.Analytics
 import com.aitranslatorpro.main_feature.domain.repository.TextRecognitionRepository
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -29,10 +30,12 @@ class CameraViewModel(private val repository: TextRecognitionRepository) : ViewM
         viewModelScope.launch {
             _state.value = try {
                 val text = repository.recognize(bitmap, rotationDegrees)
+                Analytics.log("camera_scan", "result" to if (text.isBlank()) "no_text" else "found")
                 if (text.isBlank()) ScanState.NoText else ScanState.Found(text)
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
+                Analytics.log("camera_scan", "result" to "failed")
                 ScanState.Failed
             }
         }

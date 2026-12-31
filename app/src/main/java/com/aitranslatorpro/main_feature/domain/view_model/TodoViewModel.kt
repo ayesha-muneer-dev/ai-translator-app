@@ -1,5 +1,7 @@
 package com.aitranslatorpro.main_feature.domain.view_model
 
+import com.aitranslatorpro.core.analytics.Analytics
+
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.aitranslatorpro.main_feature.domain.entity.Todo
@@ -34,14 +36,23 @@ class TodoViewModel(private val repository: TodoRepository) : ViewModel() {
     fun add(title: String) {
         val clean = title.trim()
         if (clean.isEmpty()) return
-        viewModelScope.launch { repository.add(clean) }
+        viewModelScope.launch {
+            repository.add(clean)
+            Analytics.log("todo_add")
+        }
     }
 
     fun toggle(todo: Todo) {
-        viewModelScope.launch { repository.setDone(todo.id, !todo.isDone) }
+        viewModelScope.launch {
+            repository.setDone(todo.id, !todo.isDone)
+            Analytics.log("todo_toggle", "done" to !todo.isDone)
+        }
     }
 
     fun delete(todo: Todo) {
-        viewModelScope.launch { repository.delete(todo.id) }
+        viewModelScope.launch {
+            repository.delete(todo.id)
+            Analytics.log("todo_delete")
+        }
     }
 }

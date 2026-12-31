@@ -1,5 +1,7 @@
 package com.aitranslatorpro.main_feature.domain.view_model
 
+import com.aitranslatorpro.core.analytics.Analytics
+
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.aitranslatorpro.main_feature.domain.entity.TranslationLanguage
@@ -42,10 +44,12 @@ class OfflineLanguagesViewModel(private val repository: OfflineLanguageRepositor
         viewModelScope.launch {
             try {
                 repository.download(language, wifiOnly)
+                Analytics.log("offline_language_download", "language" to language.displayName, "result" to "success")
                 _state.update { it.copy(downloaded = it.downloaded + language) }
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
+                Analytics.log("offline_language_download", "language" to language.displayName, "result" to "failed")
                 _failures.update { it + 1 }
             } finally {
                 _state.update { it.copy(downloading = it.downloading - language) }
@@ -57,6 +61,7 @@ class OfflineLanguagesViewModel(private val repository: OfflineLanguageRepositor
         viewModelScope.launch {
             try {
                 repository.delete(language)
+                Analytics.log("offline_language_delete", "language" to language.displayName)
                 _state.update { it.copy(downloaded = it.downloaded - language) }
             } catch (e: CancellationException) {
                 throw e

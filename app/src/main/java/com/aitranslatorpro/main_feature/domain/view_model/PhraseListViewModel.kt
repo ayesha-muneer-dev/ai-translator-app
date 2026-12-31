@@ -1,5 +1,7 @@
 package com.aitranslatorpro.main_feature.domain.view_model
 
+import com.aitranslatorpro.core.analytics.Analytics
+
 import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -120,15 +122,15 @@ class PhraseListViewModel(
     fun save(item: PhraseItem, onDone: (Boolean) -> Unit) {
         val text = item.translation ?: return
         viewModelScope.launch {
-            onDone(
-                saved.save(
-                    sourceText = item.source,
-                    translatedText = text,
-                    sourceLanguage = TranslationLanguage.ENGLISH.displayName,
-                    targetLanguage = _target.value.displayName,
-                    kind = SavedKind.TEXT
-                )
+            val wasSaved = saved.save(
+                sourceText = item.source,
+                translatedText = text,
+                sourceLanguage = TranslationLanguage.ENGLISH.displayName,
+                targetLanguage = _target.value.displayName,
+                kind = SavedKind.TEXT
             )
+            if (wasSaved) Analytics.log("phrase_save", "to" to _target.value.displayName)
+            onDone(wasSaved)
         }
     }
 }

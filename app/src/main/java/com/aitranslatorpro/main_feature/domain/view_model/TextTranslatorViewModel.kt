@@ -1,5 +1,7 @@
 package com.aitranslatorpro.main_feature.domain.view_model
 
+import com.aitranslatorpro.core.analytics.Analytics
+
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.aitranslatorpro.main_feature.domain.entity.TranslationError
@@ -63,12 +65,20 @@ class TextTranslatorViewModel(
                         _state.value = TranslationState.Loading(downloadingModel = true)
                     }
                 )
+                Analytics.log(
+                    "translate_text",
+                    "from" to _sourceLanguage.value.displayName,
+                    "to" to _targetLanguage.value.displayName,
+                    "chars" to input.length
+                )
                 TranslationState.Success(result)
             } catch (e: CancellationException) {
                 throw e
             } catch (e: TranslationException) {
+                Analytics.log("translate_failed", "reason" to e.error.name)
                 TranslationState.Error(e.error)
             } catch (e: Exception) {
+                Analytics.log("translate_failed", "reason" to TranslationError.FAILED.name)
                 TranslationState.Error(TranslationError.FAILED)
             }
         }
@@ -105,6 +115,7 @@ class TextTranslatorViewModel(
                 targetLanguage = _targetLanguage.value.displayName,
                 kind = kind
             )
+            if (saved) Analytics.log("save_translation", "kind" to kind.name)
             onDone(saved)
         }
     }

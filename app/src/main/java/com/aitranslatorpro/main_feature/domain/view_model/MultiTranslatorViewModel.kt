@@ -1,5 +1,7 @@
 package com.aitranslatorpro.main_feature.domain.view_model
 
+import com.aitranslatorpro.core.analytics.Analytics
+
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.aitranslatorpro.main_feature.domain.entity.TranslationException
@@ -75,6 +77,12 @@ class MultiTranslatorViewModel(
         if (input.isEmpty() || languages.isEmpty()) return
         _results.value = languages.map { MultiResult(it) }
         _loading.value = true
+        Analytics.log(
+            "translate_multi",
+            "from" to from.displayName,
+            "targets" to languages.size,
+            "chars" to input.length
+        )
         job = viewModelScope.launch {
             try {
                 coroutineScope {

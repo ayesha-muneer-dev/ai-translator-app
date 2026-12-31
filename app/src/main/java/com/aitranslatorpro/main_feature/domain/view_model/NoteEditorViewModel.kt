@@ -1,5 +1,7 @@
 package com.aitranslatorpro.main_feature.domain.view_model
 
+import com.aitranslatorpro.core.analytics.Analytics
+
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.aitranslatorpro.main_feature.domain.entity.Note
@@ -32,6 +34,7 @@ class NoteEditorViewModel(
         }
         viewModelScope.launch {
             repository.save(noteId, heading.trim(), body.trim())
+            Analytics.log("note_save", "is_new" to (noteId == 0L))
             onSaved(true)
         }
     }
@@ -43,6 +46,7 @@ class NoteEditorViewModel(
         }
         viewModelScope.launch {
             repository.delete(noteId)
+            Analytics.log("note_delete")
             onDeleted()
         }
     }

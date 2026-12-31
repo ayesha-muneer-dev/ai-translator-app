@@ -8,6 +8,7 @@ import androidx.fragment.app.FragmentManager
 import androidx.navigation.NavController
 import androidx.navigation.navOptions
 import com.aitranslatorpro.R
+import com.aitranslatorpro.core.analytics.Analytics
 import com.aitranslatorpro.core.component.TranslationToolsSheet
 import com.aitranslatorpro.databinding.ActivityMainBinding
 
@@ -39,6 +40,12 @@ class BottomNavController(
         binding.navTools.setOnClickListener { openToolsSheet() }
 
         navController.addOnDestinationChangedListener { _, destination, _ ->
+            // One screen_view per screen, named after the destination id (e.g. "cameraFragment").
+            val screenName = runCatching {
+                binding.root.resources.getResourceEntryName(destination.id)
+            }.getOrDefault("unknown")
+            Analytics.screen(screenName)
+
             val isTab = destination.id in tabs.values
             binding.bottomNavContainer.visibility = if (isTab) View.VISIBLE else View.GONE
             tabs.forEach { (view, id) -> view.isSelected = id == destination.id }

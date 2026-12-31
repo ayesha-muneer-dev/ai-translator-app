@@ -1,5 +1,7 @@
 package com.aitranslatorpro.main_feature.domain.view_model
 
+import com.aitranslatorpro.core.analytics.Analytics
+
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.aitranslatorpro.main_feature.domain.entity.DictionaryError
@@ -39,12 +41,15 @@ class DictionaryViewModel(private val repository: DictionaryRepository) : ViewMo
             _state.value = try {
                 val entry = repository.define(word)
                 repository.addRecent(entry.word.ifBlank { word })
+                Analytics.log("dictionary_search", "result" to "found")
                 DictionaryState.Result(entry)
             } catch (e: CancellationException) {
                 throw e
             } catch (e: DictionaryException) {
+                Analytics.log("dictionary_search", "result" to e.error.name)
                 DictionaryState.Error(word, e.error)
             } catch (e: Exception) {
+                Analytics.log("dictionary_search", "result" to DictionaryError.FAILED.name)
                 DictionaryState.Error(word, DictionaryError.FAILED)
             }
         }

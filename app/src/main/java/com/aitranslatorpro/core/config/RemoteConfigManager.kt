@@ -26,10 +26,10 @@ class RemoteConfigManager {
     private val _flags = MutableStateFlow(FeatureFlags())
     val flags: StateFlow<FeatureFlags> = _flags.asStateFlow()
 
-    fun start() {
+    fun start(debug: Boolean = false) {
         remoteConfig.setConfigSettingsAsync(
             FirebaseRemoteConfigSettings.Builder()
-                .setMinimumFetchIntervalInSeconds(FETCH_INTERVAL_SECONDS)
+                .setMinimumFetchIntervalInSeconds(if (debug) 0L else FETCH_INTERVAL_SECONDS)
                 .build()
         )
         remoteConfig.setDefaultsAsync(
@@ -77,6 +77,7 @@ class RemoteConfigManager {
             phrasebook = remoteConfig.getBoolean(KEY_PHRASEBOOK)
         )
         Log.d(TAG, "Feature flags: ${_flags.value}")
+        Log.d(TAG, "fetchStatus=${remoteConfig.info.lastFetchStatus} sources=${remoteConfig.all.mapValues { it.value.source }}")
     }
 
     companion object {

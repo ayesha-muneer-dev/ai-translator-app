@@ -11,12 +11,14 @@ import org.koin.core.context.startKoin
 class BaseApp : Application() {
     override fun onCreate() {
         super.onCreate()
+        com.aitranslatorpro.core.analytics.Analytics.init(this)
         startKoin {
             androidLogger()
             androidContext(this@BaseApp)
             modules(appModule)
         }
         // Load feature flags from Firebase Remote Config (defaults/cached values apply until it finishes).
-        getKoin().get<RemoteConfigManager>().start()
+        val isDebug = (applicationInfo.flags and android.content.pm.ApplicationInfo.FLAG_DEBUGGABLE) != 0
+        getKoin().get<RemoteConfigManager>().start(debug = isDebug)
     }
 }
